@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ENAUSDT",
+    "buy_surge_ratio": 10.154700301750736,
+    "signal_time": "20:00:00",
+    "signal_date": "2024-12-14 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.0086,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KAIAUSDT",
+    "buy_surge_ratio": 39.46609480875205,
+    "signal_time": "08:00:00",
+    "signal_date": "2024-12-14 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2975,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVSUSDT",
+    "buy_surge_ratio": 15.112000594586776,
+    "signal_time": "15:00:00",
+    "signal_date": "2024-12-14 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 11.496,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

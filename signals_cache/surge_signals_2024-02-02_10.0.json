@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 12.043498877007975,
+    "signal_time": "11:00:00",
+    "signal_date": "2024-02-02 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.1366,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NMRUSDT",
+    "buy_surge_ratio": 12.207174725196724,
+    "signal_time": "07:00:00",
+    "signal_date": "2024-02-02 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 22.9,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PYTHUSDT",
+    "buy_surge_ratio": 14.770653261278046,
+    "signal_time": "08:00:00",
+    "signal_date": "2024-02-02 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4948,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

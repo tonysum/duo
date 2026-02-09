@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "HIGHUSDT",
+    "buy_surge_ratio": 12.05489614141511,
+    "signal_time": "21:00:00",
+    "signal_date": "2023-03-12 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.092,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RSRUSDT",
+    "buy_surge_ratio": 23.71704715944056,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-03-12 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.00386,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

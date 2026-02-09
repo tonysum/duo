@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Data files (keep .gitkeep)
+data/*.duckdb
+
+# Reports — CSV outputs (keep directory via .gitkeep)
+reports/*.csv
+!reports/.gitkeep
+
+# Analysis output — PNG charts (keep directory via .gitkeep)
+analysis/output/*/
+!analysis/output/.gitkeep
+
+# Ruff cache
+.ruff_cache/

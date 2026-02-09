@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "APEUSDT",
+    "buy_surge_ratio": 12.38245168422643,
+    "signal_time": "21:00:00",
+    "signal_date": "2022-09-17 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 5.637,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XRPUSDT",
+    "buy_surge_ratio": 10.614016263642176,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-09-17 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3693,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

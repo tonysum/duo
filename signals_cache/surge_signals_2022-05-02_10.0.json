@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ALGOUSDT",
+    "buy_surge_ratio": 13.534862099506675,
+    "signal_time": "22:00:00",
+    "signal_date": "2022-05-02 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6196,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "WOOUSDT",
+    "buy_surge_ratio": 17.577372859887934,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-05-02 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.35588,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

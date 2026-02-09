@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "COMPUSDT",
+    "buy_surge_ratio": 16.07584819062469,
+    "signal_time": "23:00:00",
+    "signal_date": "2022-07-09 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 55.05,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ONTUSDT",
+    "buy_surge_ratio": 14.231068225096706,
+    "signal_time": "05:00:00",
+    "signal_date": "2022-07-09 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2728,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "QTUMUSDT",
+    "buy_surge_ratio": 10.92775323614037,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-07-09 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.096,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

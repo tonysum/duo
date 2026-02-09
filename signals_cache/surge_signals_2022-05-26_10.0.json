@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "BTCDOMUSDT",
+    "buy_surge_ratio": 17.842635842663725,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-05-26 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1473.9,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GMTUSDT",
+    "buy_surge_ratio": 12.80463244735166,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-05-26 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.1145,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SKLUSDT",
+    "buy_surge_ratio": 12.543021396677345,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-05-26 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06773,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

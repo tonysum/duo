@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "PEOPLEUSDT",
+    "buy_surge_ratio": 15.177787684676195,
+    "signal_time": "10:00:00",
+    "signal_date": "2023-05-13 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.01693,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

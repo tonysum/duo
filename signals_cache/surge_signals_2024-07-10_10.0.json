@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 11.325775726336465,
+    "signal_time": "17:00:00",
+    "signal_date": "2024-07-10 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03106,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GTCUSDT",
+    "buy_surge_ratio": 14.487240946755318,
+    "signal_time": "17:00:00",
+    "signal_date": "2024-07-10 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.821,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OXTUSDT",
+    "buy_surge_ratio": 153.88111771050023,
+    "signal_time": "15:00:00",
+    "signal_date": "2024-07-10 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0694,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "WLDUSDT",
+    "buy_surge_ratio": 12.016146216529664,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-07-10 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.9362,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "VETUSDT",
+    "buy_surge_ratio": 20.52446860611242,
+    "signal_time": "10:00:00",
+    "signal_date": "2025-01-21 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.047474,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

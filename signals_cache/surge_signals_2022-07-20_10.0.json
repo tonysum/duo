@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ANKRUSDT",
+    "buy_surge_ratio": 12.193359290947612,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-07-20 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03307,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 30.709914602892685,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-07-20 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.5203,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

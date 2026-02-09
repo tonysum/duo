@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ETHWUSDT",
+    "buy_surge_ratio": 13.614650265266846,
+    "signal_time": "07:00:00",
+    "signal_date": "2024-02-21 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.044,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SFPUSDT",
+    "buy_surge_ratio": 16.983787450656397,
+    "signal_time": "08:00:00",
+    "signal_date": "2024-02-21 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.8411,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

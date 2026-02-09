@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 27.963314542897077,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-08-01 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04245,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CHZUSDT",
+    "buy_surge_ratio": 49.98801638032565,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-08-01 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.14488,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ENJUSDT",
+    "buy_surge_ratio": 25.65060049747984,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-08-01 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6577,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KAVAUSDT",
+    "buy_surge_ratio": 12.75185530052604,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-08-01 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.9934,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

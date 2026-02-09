@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "FLOWUSDT",
+    "buy_surge_ratio": 10.385092345997029,
+    "signal_time": "01:00:00",
+    "signal_date": "2023-01-03 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.698,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "CTSIUSDT",
+    "buy_surge_ratio": 29.340434550231414,
+    "signal_time": "17:00:00",
+    "signal_date": "2023-10-07 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1271,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CYBERUSDT",
+    "buy_surge_ratio": 33.76720548271957,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-10-07 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 5.228,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "JOEUSDT",
+    "buy_surge_ratio": 10.323983887948215,
+    "signal_time": "06:00:00",
+    "signal_date": "2023-10-07 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2663,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 15.74787510389019,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-10-07 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1858,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

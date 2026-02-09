@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "DASHUSDT",
+    "buy_surge_ratio": 10.010551655947866,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-01-07 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 131.08,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KNCUSDT",
+    "buy_surge_ratio": 18.821973679415272,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-01-07 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.446,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

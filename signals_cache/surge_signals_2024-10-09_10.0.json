@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "HOOKUSDT",
+    "buy_surge_ratio": 11.706059207959079,
+    "signal_time": "06:00:00",
+    "signal_date": "2024-10-09 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4461,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LISTAUSDT",
+    "buy_surge_ratio": 24.5855504444093,
+    "signal_time": "06:00:00",
+    "signal_date": "2024-10-09 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3583,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "POWRUSDT",
+    "buy_surge_ratio": 17.244391430465566,
+    "signal_time": "03:00:00",
+    "signal_date": "2024-10-09 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2227,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "QNTUSDT",
+    "buy_surge_ratio": 24.501343895883434,
+    "signal_time": "19:00:00",
+    "signal_date": "2024-10-09 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 65.63,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

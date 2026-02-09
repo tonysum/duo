@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "HBARUSDT",
+    "buy_surge_ratio": 22.524248030823372,
+    "signal_time": "06:00:00",
+    "signal_date": "2023-07-18 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.05252,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MAVUSDT",
+    "buy_surge_ratio": 13.068461933220066,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-07-18 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3622,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZILUSDT",
+    "buy_surge_ratio": 10.734736553584122,
+    "signal_time": "05:00:00",
+    "signal_date": "2023-07-18 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02268,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

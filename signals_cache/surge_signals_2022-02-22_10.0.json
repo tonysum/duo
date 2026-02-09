@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "HBARUSDT",
+    "buy_surge_ratio": 27.611053675966126,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-02-22 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.23144,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "JASMYUSDT",
+    "buy_surge_ratio": 10.21177198172619,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-12-31 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.003015,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 13.564331781362913,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-12-31 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6994,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

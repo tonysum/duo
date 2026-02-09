@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "AAVEUSDT",
+    "buy_surge_ratio": 13.246238782877057,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-06-29 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 64.65,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SNXUSDT",
+    "buy_surge_ratio": 17.011231081717064,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-06-29 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.296,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

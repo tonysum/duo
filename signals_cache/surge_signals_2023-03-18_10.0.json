@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "1000LUNCUSDT",
+    "buy_surge_ratio": 10.41705019422179,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-03-18 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1421,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LUNA2USDT",
+    "buy_surge_ratio": 10.03356435235901,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-03-18 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.5034,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "XMRUSDT",
+    "buy_surge_ratio": 35.28951134937776,
+    "signal_time": "23:00:00",
+    "signal_date": "2022-03-08 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 203.03,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

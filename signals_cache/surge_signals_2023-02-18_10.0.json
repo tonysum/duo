@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "GTCUSDT",
+    "buy_surge_ratio": 28.170689265255735,
+    "signal_time": "17:00:00",
+    "signal_date": "2023-02-18 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.333,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PHBUSDT",
+    "buy_surge_ratio": 10.890569550520464,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-02-18 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.4398,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SPELLUSDT",
+    "buy_surge_ratio": 12.303082844131103,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-02-18 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0010299,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ARUSDT",
+    "buy_surge_ratio": 12.341376481021115,
+    "signal_time": "19:00:00",
+    "signal_date": "2022-06-30 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 9.289,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RLCUSDT",
+    "buy_surge_ratio": 36.93938015420194,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-06-30 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.9881,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

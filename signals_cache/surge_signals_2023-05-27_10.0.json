@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "NEOUSDT",
+    "buy_surge_ratio": 10.621519443946248,
+    "signal_time": "17:00:00",
+    "signal_date": "2023-05-27 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 10.473,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

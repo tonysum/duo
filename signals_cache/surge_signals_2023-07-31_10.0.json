@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "HIGHUSDT",
+    "buy_surge_ratio": 10.452587153169004,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-07-31 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.198,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MAVUSDT",
+    "buy_surge_ratio": 11.38351900476207,
+    "signal_time": "06:00:00",
+    "signal_date": "2023-07-31 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3193,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SPELLUSDT",
+    "buy_surge_ratio": 11.93757535914602,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-07-31 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0004802,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVGUSDT",
+    "buy_surge_ratio": 15.216746068599404,
+    "signal_time": "04:00:00",
+    "signal_date": "2023-07-31 04:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.004942,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

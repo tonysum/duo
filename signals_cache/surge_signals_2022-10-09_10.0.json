@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "GALAUSDT",
+    "buy_surge_ratio": 17.120293371890448,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-10-09 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04194,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "QTUMUSDT",
+    "buy_surge_ratio": 15.51495082327193,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-10-09 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.834,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZILUSDT",
+    "buy_surge_ratio": 27.852192904357175,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-10-09 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03252,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

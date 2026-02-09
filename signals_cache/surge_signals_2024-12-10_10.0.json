@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "SCRUSDT",
+    "buy_surge_ratio": 11.273347765111192,
+    "signal_time": "05:00:00",
+    "signal_date": "2024-12-10 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.124,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

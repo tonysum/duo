@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 11.157581008207412,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-02-02 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03047,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NEOUSDT",
+    "buy_surge_ratio": 16.81984655999191,
+    "signal_time": "21:00:00",
+    "signal_date": "2023-02-02 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 8.996,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRBUSDT",
+    "buy_surge_ratio": 11.402390791224693,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-02-02 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 18.2,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

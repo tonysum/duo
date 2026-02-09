@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "CHZUSDT",
+    "buy_surge_ratio": 15.481794885231006,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-05-18 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.13242,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DYDXUSDT",
+    "buy_surge_ratio": 10.176621820326597,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-05-18 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.12,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FLOWUSDT",
+    "buy_surge_ratio": 11.774234669367829,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-05-18 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.93,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

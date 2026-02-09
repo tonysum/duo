@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "DENTUSDT",
+    "buy_surge_ratio": 21.964278972411197,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-01-10 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.000788,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HOTUSDT",
+    "buy_surge_ratio": 12.109791558862232,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-01-10 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.001648,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 18.84336958971193,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-01-10 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02612,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "WOOUSDT",
+    "buy_surge_ratio": 39.91338941218744,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-01-10 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.17911,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

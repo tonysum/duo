@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "SPELLUSDT",
+    "buy_surge_ratio": 35.41014235822433,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-09-15 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.001282,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

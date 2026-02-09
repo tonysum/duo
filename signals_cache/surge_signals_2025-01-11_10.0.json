@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ETHWUSDT",
+    "buy_surge_ratio": 12.50008730181081,
+    "signal_time": "20:00:00",
+    "signal_date": "2025-01-11 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.0535,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GLMUSDT",
+    "buy_surge_ratio": 10.42174159850935,
+    "signal_time": "00:00:00",
+    "signal_date": "2025-01-11 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.42053,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HIVEUSDT",
+    "buy_surge_ratio": 13.094185471776386,
+    "signal_time": "00:00:00",
+    "signal_date": "2025-01-11 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.55815,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TNSRUSDT",
+    "buy_surge_ratio": 13.644866558266461,
+    "signal_time": "13:00:00",
+    "signal_date": "2025-01-11 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3929,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

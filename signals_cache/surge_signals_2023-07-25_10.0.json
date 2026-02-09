@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ASTRUSDT",
+    "buy_surge_ratio": 34.67867827602598,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-07-25 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04541,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BTCDOMUSDT",
+    "buy_surge_ratio": 14.573400128049553,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-07-25 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1775.6,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KNCUSDT",
+    "buy_surge_ratio": 12.310765566510996,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-07-25 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7048,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

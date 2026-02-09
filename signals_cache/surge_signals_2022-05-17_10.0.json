@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "KNCUSDT",
+    "buy_surge_ratio": 10.561696144327003,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-05-17 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.964,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 10.552625650876326,
+    "signal_time": "23:00:00",
+    "signal_date": "2022-05-17 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6116,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

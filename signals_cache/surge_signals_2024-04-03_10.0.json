@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ATAUSDT",
+    "buy_surge_ratio": 10.282354302725029,
+    "signal_time": "14:00:00",
+    "signal_date": "2024-04-03 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1875,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OGNUSDT",
+    "buy_surge_ratio": 11.00182120776137,
+    "signal_time": "00:00:00",
+    "signal_date": "2024-04-03 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1969,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

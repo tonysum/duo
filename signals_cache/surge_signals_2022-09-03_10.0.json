@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "AXSUSDT",
+    "buy_surge_ratio": 11.195642666090132,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-09-03 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 14.99,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FILUSDT",
+    "buy_surge_ratio": 14.141963327880987,
+    "signal_time": "05:00:00",
+    "signal_date": "2022-09-03 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 6.471,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

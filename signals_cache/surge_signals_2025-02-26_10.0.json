@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "GUSDT",
+    "buy_surge_ratio": 11.894096380459425,
+    "signal_time": "13:00:00",
+    "signal_date": "2025-02-26 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02093,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LPTUSDT",
+    "buy_surge_ratio": 22.068313842607324,
+    "signal_time": "03:00:00",
+    "signal_date": "2025-02-26 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 7.716,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SAFEUSDT",
+    "buy_surge_ratio": 121.19987899995456,
+    "signal_time": "15:00:00",
+    "signal_date": "2025-02-26 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4533,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZETAUSDT",
+    "buy_surge_ratio": 11.353242320463213,
+    "signal_time": "17:00:00",
+    "signal_date": "2025-02-26 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.279,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

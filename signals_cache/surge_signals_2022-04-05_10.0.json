@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "ANKRUSDT",
+    "buy_surge_ratio": 17.524498010858544,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-04-05 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.09126,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

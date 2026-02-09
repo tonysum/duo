@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "C98USDT",
+    "buy_surge_ratio": 18.78293230030263,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-10-17 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1457,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTAUSDT",
+    "buy_surge_ratio": 45.83677932474036,
+    "signal_time": "00:00:00",
+    "signal_date": "2023-10-17 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1538,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

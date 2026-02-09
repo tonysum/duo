@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1INCHUSDT",
+    "buy_surge_ratio": 11.775947120613434,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-01-19 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4615,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RVNUSDT",
+    "buy_surge_ratio": 19.3187100748699,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-01-19 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02525,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SNXUSDT",
+    "buy_surge_ratio": 12.509517573181618,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-01-19 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.284,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XTZUSDT",
+    "buy_surge_ratio": 13.455756170432783,
+    "signal_time": "10:00:00",
+    "signal_date": "2023-01-19 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.006,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

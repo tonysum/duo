@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ARKUSDT",
+    "buy_surge_ratio": 10.246858143556711,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-06-09 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.8986,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BICOUSDT",
+    "buy_surge_ratio": 12.341121729230826,
+    "signal_time": "11:00:00",
+    "signal_date": "2024-06-09 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6056,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TURBOUSDT",
+    "buy_surge_ratio": 12.787379090557167,
+    "signal_time": "14:00:00",
+    "signal_date": "2024-06-09 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.006693,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

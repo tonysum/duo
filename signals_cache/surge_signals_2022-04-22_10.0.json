@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "CRVUSDT",
+    "buy_surge_ratio": 20.741569046073543,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-04-22 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.501,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 12.231581862412211,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-04-22 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.6868,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ONTUSDT",
+    "buy_surge_ratio": 15.029438697973946,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-04-22 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5609,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

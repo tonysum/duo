@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ATAUSDT",
+    "buy_surge_ratio": 22.35292943825729,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-05-22 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.175,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 22.261962188552356,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-05-22 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5887,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

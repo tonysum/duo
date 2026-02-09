@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "LRCUSDT",
+    "buy_surge_ratio": 15.67115941243904,
+    "signal_time": "21:00:00",
+    "signal_date": "2022-01-06 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.01045,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MANAUSDT",
+    "buy_surge_ratio": 20.995571469527928,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-01-06 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.334,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

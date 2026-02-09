@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "FLOWUSDT",
+    "buy_surge_ratio": 39.67031047977853,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-05-10 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 4.12,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SKLUSDT",
+    "buy_surge_ratio": 12.094111906400473,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-05-10 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1107,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

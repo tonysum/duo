@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "RLCUSDT",
+    "buy_surge_ratio": 10.4025777869266,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-12-24 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.2849,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SOLUSDT",
+    "buy_surge_ratio": 10.578338319179972,
+    "signal_time": "05:00:00",
+    "signal_date": "2022-12-24 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 11.354,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

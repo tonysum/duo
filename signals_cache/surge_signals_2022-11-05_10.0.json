@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "AXSUSDT",
+    "buy_surge_ratio": 12.26624149731297,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-11-05 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 11.45,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 26.611318953914946,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-11-05 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03693,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KSMUSDT",
+    "buy_surge_ratio": 10.580765571180267,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-11-05 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 39.31,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PEOPLEUSDT",
+    "buy_surge_ratio": 10.05137382866797,
+    "signal_time": "03:00:00",
+    "signal_date": "2022-11-05 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0329,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

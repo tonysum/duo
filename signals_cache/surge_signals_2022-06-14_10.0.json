@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 15.270149125043034,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-06-14 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0288,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OGNUSDT",
+    "buy_surge_ratio": 10.663817782857427,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-06-14 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2191,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SKLUSDT",
+    "buy_surge_ratio": 12.099831386475937,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-06-14 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.05776,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

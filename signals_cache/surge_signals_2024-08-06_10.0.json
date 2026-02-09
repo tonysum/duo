@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "RONINUSDT",
+    "buy_surge_ratio": 13.960466537906285,
+    "signal_time": "10:00:00",
+    "signal_date": "2024-08-06 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.3988,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

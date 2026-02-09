@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "DUSDT",
+    "buy_surge_ratio": 12.429239912855675,
+    "signal_time": "09:00:00",
+    "signal_date": "2025-03-08 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06589,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NEIROUSDT",
+    "buy_surge_ratio": 10.645389725202469,
+    "signal_time": "11:00:00",
+    "signal_date": "2025-03-08 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0002467,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "VINEUSDT",
+    "buy_surge_ratio": 10.925314149085457,
+    "signal_time": "10:00:00",
+    "signal_date": "2025-03-08 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03501,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVSUSDT",
+    "buy_surge_ratio": 14.579221308584108,
+    "signal_time": "06:00:00",
+    "signal_date": "2025-03-08 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 6.039,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "LQTYUSDT",
+    "buy_surge_ratio": 14.04386103837274,
+    "signal_time": "10:00:00",
+    "signal_date": "2024-01-11 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.5271,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STGUSDT",
+    "buy_surge_ratio": 14.727294742584354,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-01-11 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6018,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XTZUSDT",
+    "buy_surge_ratio": 27.535361775360492,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-01-11 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.162,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

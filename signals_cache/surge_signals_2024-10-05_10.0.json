@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "BANDUSDT",
+    "buy_surge_ratio": 15.04914417603172,
+    "signal_time": "14:00:00",
+    "signal_date": "2024-10-05 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.1459,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BELUSDT",
+    "buy_surge_ratio": 12.389846894161991,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-10-05 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5284,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FIOUSDT",
+    "buy_surge_ratio": 17.8354872121986,
+    "signal_time": "18:00:00",
+    "signal_date": "2024-10-05 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03248,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ICXUSDT",
+    "buy_surge_ratio": 19.73856758442355,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-10-05 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1391,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

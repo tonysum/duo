@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "CELOUSDT",
+    "buy_surge_ratio": 10.782485735029317,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-04-03 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.649,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 18.30217003319737,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-04-03 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.8863,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

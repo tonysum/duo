@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "AAVEUSDT",
+    "buy_surge_ratio": 12.678045375017597,
+    "signal_time": "17:00:00",
+    "signal_date": "2023-11-16 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 94.33,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "POWRUSDT",
+    "buy_surge_ratio": 12.021442224038385,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-11-16 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2753,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RLCUSDT",
+    "buy_surge_ratio": 10.53394809040756,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-11-16 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.4143,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "WOOUSDT",
+    "buy_surge_ratio": 13.593560417712139,
+    "signal_time": "15:00:00",
+    "signal_date": "2023-11-16 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.28082,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

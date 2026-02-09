@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ONTUSDT",
+    "buy_surge_ratio": 14.533076375601349,
+    "signal_time": "19:00:00",
+    "signal_date": "2023-03-26 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2301,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TUSDT",
+    "buy_surge_ratio": 25.507213954500305,
+    "signal_time": "00:00:00",
+    "signal_date": "2023-03-26 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04082,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

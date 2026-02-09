@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "LUNA2USDT",
+    "buy_surge_ratio": 33.951722330804124,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-03-23 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.3025,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

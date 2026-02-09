@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "COMPUSDT",
+    "buy_surge_ratio": 11.719741542111684,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-08-06 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 63.7,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ICXUSDT",
+    "buy_surge_ratio": 14.906873939314709,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-08-06 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.345,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "WOOUSDT",
+    "buy_surge_ratio": 10.727610675787462,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-08-06 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.25998,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZILUSDT",
+    "buy_surge_ratio": 14.81826835554547,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-08-06 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04851,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ATAUSDT",
+    "buy_surge_ratio": 10.826919643225771,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-02-04 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4354,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ONTUSDT",
+    "buy_surge_ratio": 39.829375078882116,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-02-04 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5596,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZILUSDT",
+    "buy_surge_ratio": 14.747616761562394,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-02-04 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04917,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

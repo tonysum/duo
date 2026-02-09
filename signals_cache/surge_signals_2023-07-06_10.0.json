@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ENSUSDT",
+    "buy_surge_ratio": 11.561228119708494,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-07-06 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 9.171,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 10.077634788590476,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-07-06 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03544,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BELUSDT",
+    "buy_surge_ratio": 28.95284850428926,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-07-06 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7011,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USDCUSDT",
+    "buy_surge_ratio": 24.61170055601816,
+    "signal_time": "06:00:00",
+    "signal_date": "2023-07-06 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.99927,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

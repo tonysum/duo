@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "MOVEUSDT",
+    "buy_surge_ratio": 14.646881693728906,
+    "signal_time": "14:00:00",
+    "signal_date": "2025-01-28 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.8714,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SANTOSUSDT",
+    "buy_surge_ratio": 14.280248389424287,
+    "signal_time": "00:00:00",
+    "signal_date": "2025-01-28 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.272,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

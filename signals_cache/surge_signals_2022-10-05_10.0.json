@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "DASHUSDT",
+    "buy_surge_ratio": 11.027265078341149,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-10-05 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 42.41,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SUSHIUSDT",
+    "buy_surge_ratio": 14.905766392899396,
+    "signal_time": "21:00:00",
+    "signal_date": "2022-10-05 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.299,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

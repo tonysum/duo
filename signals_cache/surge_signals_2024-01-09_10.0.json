@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "DOGEUSDT",
+    "buy_surge_ratio": 11.521581236431457,
+    "signal_time": "17:00:00",
+    "signal_date": "2024-01-09 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08034,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RIFUSDT",
+    "buy_surge_ratio": 10.733209307124618,
+    "signal_time": "12:00:00",
+    "signal_date": "2024-01-09 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.15379,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

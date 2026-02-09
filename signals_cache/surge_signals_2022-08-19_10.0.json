@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "IOSTUSDT",
+    "buy_surge_ratio": 11.627564573391512,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-08-19 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.013396,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

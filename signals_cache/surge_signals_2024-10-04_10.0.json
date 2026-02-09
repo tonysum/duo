@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARKUSDT",
+    "buy_surge_ratio": 14.770709913011034,
+    "signal_time": "14:00:00",
+    "signal_date": "2024-10-04 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4229,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DIAUSDT",
+    "buy_surge_ratio": 18.332905787443103,
+    "signal_time": "18:00:00",
+    "signal_date": "2024-10-04 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7857,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HOOKUSDT",
+    "buy_surge_ratio": 25.01936051969386,
+    "signal_time": "05:00:00",
+    "signal_date": "2024-10-04 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.447,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SYNUSDT",
+    "buy_surge_ratio": 15.572914650590448,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-10-04 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4332,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

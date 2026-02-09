@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 12.771889336052347,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-12-10 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03487,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "EGLDUSDT",
+    "buy_surge_ratio": 10.2702675480541,
+    "signal_time": "02:00:00",
+    "signal_date": "2023-12-10 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 67.2,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LUNA2USDT",
+    "buy_surge_ratio": 13.569227248104486,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-12-10 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.1122,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USTCUSDT",
+    "buy_surge_ratio": 11.889184416617924,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-12-10 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.05186,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

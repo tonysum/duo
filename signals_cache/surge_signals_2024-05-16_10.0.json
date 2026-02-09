@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "LINKUSDT",
+    "buy_surge_ratio": 13.553730586562821,
+    "signal_time": "19:00:00",
+    "signal_date": "2024-05-16 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 14.986,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RIFUSDT",
+    "buy_surge_ratio": 16.647959104131708,
+    "signal_time": "05:00:00",
+    "signal_date": "2024-05-16 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.16574,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STXUSDT",
+    "buy_surge_ratio": 11.508685883243045,
+    "signal_time": "10:00:00",
+    "signal_date": "2024-05-16 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.0675,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 10.51100484271446,
+    "signal_time": "03:00:00",
+    "signal_date": "2024-05-16 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5166,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "COMPUSDT",
+    "buy_surge_ratio": 28.686424094310457,
+    "signal_time": "05:00:00",
+    "signal_date": "2022-08-22 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 50.37,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

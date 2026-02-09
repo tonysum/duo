@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "DODOXUSDT",
+    "buy_surge_ratio": 11.407754231331104,
+    "signal_time": "01:00:00",
+    "signal_date": "2024-03-30 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.257959,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ICXUSDT",
+    "buy_surge_ratio": 21.5567788887219,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-03-30 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3718,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PEOPLEUSDT",
+    "buy_surge_ratio": 12.859462109703074,
+    "signal_time": "05:00:00",
+    "signal_date": "2024-03-30 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04025,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "YGGUSDT",
+    "buy_surge_ratio": 11.08396205540676,
+    "signal_time": "14:00:00",
+    "signal_date": "2024-03-30 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.408,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

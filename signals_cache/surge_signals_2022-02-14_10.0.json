@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "1INCHUSDT",
+    "buy_surge_ratio": 13.77709573550092,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-02-14 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.7148,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "SNXUSDT",
+    "buy_surge_ratio": 12.499609359938159,
+    "signal_time": "22:00:00",
+    "signal_date": "2022-09-20 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.327,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XLMUSDT",
+    "buy_surge_ratio": 11.99269211374953,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-09-20 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.11857,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

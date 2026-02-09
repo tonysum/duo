@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "CRVUSDT",
+    "buy_surge_ratio": 11.150647279265483,
+    "signal_time": "03:00:00",
+    "signal_date": "2022-06-13 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.733,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 12.690531904150047,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-06-13 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.11091,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HOTUSDT",
+    "buy_surge_ratio": 21.004613615889525,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-06-13 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.002038,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRXUSDT",
+    "buy_surge_ratio": 12.228246257548651,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-06-13 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06292,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

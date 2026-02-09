@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "INJUSDT",
+    "buy_surge_ratio": 14.062845399360352,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-09-24 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.635,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

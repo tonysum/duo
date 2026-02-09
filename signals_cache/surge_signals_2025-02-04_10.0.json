@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "AVAUSDT",
+    "buy_surge_ratio": 14.570231223449381,
+    "signal_time": "12:00:00",
+    "signal_date": "2025-02-04 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6771,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BANUSDT",
+    "buy_surge_ratio": 10.266481289223146,
+    "signal_time": "11:00:00",
+    "signal_date": "2025-02-04 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0567,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DODOXUSDT",
+    "buy_surge_ratio": 11.152199858552255,
+    "signal_time": "05:00:00",
+    "signal_date": "2025-02-04 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08852,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

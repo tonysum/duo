@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 15.614945015582794,
+    "signal_time": "02:00:00",
+    "signal_date": "2022-12-03 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02877,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NKNUSDT",
+    "buy_surge_ratio": 13.221114465770452,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-12-03 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08714,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 11.41690837575512,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-12-03 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3367,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "KASUSDT",
+    "buy_surge_ratio": 10.53134378269205,
+    "signal_time": "00:00:00",
+    "signal_date": "2024-02-17 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.16007,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 10.607208584965532,
+    "signal_time": "08:00:00",
+    "signal_date": "2024-02-17 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7291,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVSUSDT",
+    "buy_surge_ratio": 18.411899282553865,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-02-17 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 12.742,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZECUSDT",
+    "buy_surge_ratio": 17.547687807646135,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-02-17 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 23.05,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

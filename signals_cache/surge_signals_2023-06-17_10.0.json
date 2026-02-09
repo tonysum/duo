@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 25.992135484446774,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-06-17 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.11139,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SFPUSDT",
+    "buy_surge_ratio": 18.491968127377543,
+    "signal_time": "02:00:00",
+    "signal_date": "2023-06-17 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3829,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

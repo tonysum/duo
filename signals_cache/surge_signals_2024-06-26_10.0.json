@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "BLURUSDT",
+    "buy_surge_ratio": 19.058074167173007,
+    "signal_time": "14:00:00",
+    "signal_date": "2024-06-26 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2249,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KASUSDT",
+    "buy_surge_ratio": 11.65779480527584,
+    "signal_time": "21:00:00",
+    "signal_date": "2024-06-26 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.17291,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NMRUSDT",
+    "buy_surge_ratio": 12.115185716100234,
+    "signal_time": "15:00:00",
+    "signal_date": "2024-06-26 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 17.826,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ROSEUSDT",
+    "buy_surge_ratio": 20.29102098288313,
+    "signal_time": "07:00:00",
+    "signal_date": "2024-06-26 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08967,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 11.047663579282222,
+    "signal_time": "04:00:00",
+    "signal_date": "2022-02-08 04:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.09837,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ATAUSDT",
+    "buy_surge_ratio": 10.554055812836825,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-02-08 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4643,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "AVAXUSDT",
+    "buy_surge_ratio": 11.342997026375194,
+    "signal_time": "04:00:00",
+    "signal_date": "2022-02-08 04:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 88.93,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 15.183204237530598,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-02-08 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1038,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

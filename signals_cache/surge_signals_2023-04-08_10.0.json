@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "CHZUSDT",
+    "buy_surge_ratio": 12.402886528773328,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-04-08 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.14126,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LUNA2USDT",
+    "buy_surge_ratio": 47.748732349417075,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-04-08 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.4583,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PEOPLEUSDT",
+    "buy_surge_ratio": 64.42135548926696,
+    "signal_time": "03:00:00",
+    "signal_date": "2023-04-08 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02635,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

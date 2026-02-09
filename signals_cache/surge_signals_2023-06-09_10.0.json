@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 14.651326276617707,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-06-09 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.05767,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "buy_surge_ratio": 10.89466485265949,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-06-09 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.07023,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SKLUSDT",
+    "buy_surge_ratio": 55.27932037498435,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-06-09 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03058,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRXUSDT",
+    "buy_surge_ratio": 13.343088059671942,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-06-09 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.07507,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

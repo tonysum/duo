@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ANKRUSDT",
+    "buy_surge_ratio": 28.966107687813434,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-03-15 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06997,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 13.148968100781696,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-03-15 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06525,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FILUSDT",
+    "buy_surge_ratio": 10.147353679779046,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-03-15 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 16.593,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 13.587374637206151,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-03-15 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0772,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

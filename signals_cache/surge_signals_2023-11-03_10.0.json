@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "BTCDOMUSDT",
+    "buy_surge_ratio": 13.345477573721743,
+    "signal_time": "03:00:00",
+    "signal_date": "2023-11-03 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2186.3,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CKBUSDT",
+    "buy_surge_ratio": 12.074132468238794,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-11-03 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.003486,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LRCUSDT",
+    "buy_surge_ratio": 15.333229558200648,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-11-03 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2167,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RIFUSDT",
+    "buy_surge_ratio": 11.126599449271588,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-11-03 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.12107,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

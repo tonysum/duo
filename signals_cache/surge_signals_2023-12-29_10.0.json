@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "KASUSDT",
+    "buy_surge_ratio": 11.74642681412255,
+    "signal_time": "06:00:00",
+    "signal_date": "2023-12-29 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.12727,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MOVRUSDT",
+    "buy_surge_ratio": 15.877396813303198,
+    "signal_time": "10:00:00",
+    "signal_date": "2023-12-29 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 30.968,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NMRUSDT",
+    "buy_surge_ratio": 16.487866540753842,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-12-29 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 18.71,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OXTUSDT",
+    "buy_surge_ratio": 16.790395750306814,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-12-29 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.10536,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

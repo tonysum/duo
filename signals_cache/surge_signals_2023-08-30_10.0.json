@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ARKMUSDT",
+    "buy_surge_ratio": 13.080911689272376,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-08-30 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4754,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GTCUSDT",
+    "buy_surge_ratio": 10.61474333979779,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-08-30 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.883,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MAVUSDT",
+    "buy_surge_ratio": 13.284842777509475,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-08-30 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2282,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

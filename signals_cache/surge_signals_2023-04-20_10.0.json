@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "DOGEUSDT",
+    "buy_surge_ratio": 10.672751861155676,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-04-20 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08809,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 14.748508443303786,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-04-20 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02668,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KNCUSDT",
+    "buy_surge_ratio": 11.745763810767434,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-04-20 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7267,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

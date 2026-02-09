@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 19.092401985651243,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-08-25 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04196,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "YFIUSDT",
+    "buy_surge_ratio": 13.457857958844562,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-08-25 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 5551.0,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

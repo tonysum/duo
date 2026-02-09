@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 11.599109779639427,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-05-14 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02685,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RVNUSDT",
+    "buy_surge_ratio": 14.47888650479397,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-05-14 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02131,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TLMUSDT",
+    "buy_surge_ratio": 10.83112690420042,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-05-14 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.01583,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USDCUSDT",
+    "buy_surge_ratio": 10.475116609207058,
+    "signal_time": "23:00:00",
+    "signal_date": "2023-05-14 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.99892,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "APTUSDT",
+    "buy_surge_ratio": 89.76186767157431,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-08-09 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 7.779,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RLCUSDT",
+    "buy_surge_ratio": 16.203921925484316,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-08-09 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.255,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SPELLUSDT",
+    "buy_surge_ratio": 11.994990381274024,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-08-09 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0004714,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TLMUSDT",
+    "buy_surge_ratio": 18.72930827182815,
+    "signal_time": "06:00:00",
+    "signal_date": "2023-08-09 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0121,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "AAVEUSDT",
+    "buy_surge_ratio": 13.656635494207135,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-01-17 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 90.0,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KSMUSDT",
+    "buy_surge_ratio": 11.856811493854941,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-01-17 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 36.25,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

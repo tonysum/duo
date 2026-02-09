@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "KSMUSDT",
+    "buy_surge_ratio": 19.745365132346258,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-06-01 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 75.89,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 11.428070755747232,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-06-01 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.4336,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SKLUSDT",
+    "buy_surge_ratio": 13.005458778536488,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-06-01 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08232,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

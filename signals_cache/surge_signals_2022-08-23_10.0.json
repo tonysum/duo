@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 10.055075286779331,
+    "signal_time": "04:00:00",
+    "signal_date": "2022-08-23 04:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3076,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

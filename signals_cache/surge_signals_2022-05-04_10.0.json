@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "EGLDUSDT",
+    "buy_surge_ratio": 10.48442252803945,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-05-04 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 132.65,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "UNIUSDT",
+    "buy_surge_ratio": 10.10587323403103,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-05-04 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 7.655,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZILUSDT",
+    "buy_surge_ratio": 12.72551576158086,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-05-04 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08163,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

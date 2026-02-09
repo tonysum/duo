@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 27.08071938922162,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-06-09 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.744,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BANDUSDT",
+    "buy_surge_ratio": 17.89425371502732,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-06-09 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.8506,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 10.841547614317347,
+    "signal_time": "19:00:00",
+    "signal_date": "2022-06-09 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5615,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "VETUSDT",
+    "buy_surge_ratio": 18.23663113675553,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-06-09 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03181,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

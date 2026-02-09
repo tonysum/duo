@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "CELOUSDT",
+    "buy_surge_ratio": 11.162808294659012,
+    "signal_time": "23:00:00",
+    "signal_date": "2022-04-04 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 4.879,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "COTIUSDT",
+    "buy_surge_ratio": 11.510288911989042,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-04-04 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.30594,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "buy_surge_ratio": 11.939187719872562,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-04-04 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.15507,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 83.11766841317498,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-04-04 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.4894,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

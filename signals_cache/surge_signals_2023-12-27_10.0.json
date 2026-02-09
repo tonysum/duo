@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 14.14000511702576,
+    "signal_time": "05:00:00",
+    "signal_date": "2023-12-27 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03413,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ETHWUSDT",
+    "buy_surge_ratio": 15.602190459410537,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-12-27 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.791,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BSVUSDT",
+    "buy_surge_ratio": 10.255264896033111,
+    "signal_time": "04:00:00",
+    "signal_date": "2023-12-27 04:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 54.05,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HOOKUSDT",
+    "buy_surge_ratio": 17.058908390716358,
+    "signal_time": "05:00:00",
+    "signal_date": "2023-12-27 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.5547,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

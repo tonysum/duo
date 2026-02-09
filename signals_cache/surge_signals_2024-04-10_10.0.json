@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "UNIUSDT",
+    "buy_surge_ratio": 48.60652486613025,
+    "signal_time": "18:00:00",
+    "signal_date": "2024-04-10 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 10.271,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVSUSDT",
+    "buy_surge_ratio": 24.806838047888164,
+    "signal_time": "05:00:00",
+    "signal_date": "2024-04-10 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 15.139,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

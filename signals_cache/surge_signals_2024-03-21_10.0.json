@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "AXLUSDT",
+    "buy_surge_ratio": 12.950197148566712,
+    "signal_time": "01:00:00",
+    "signal_date": "2024-03-21 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.2255,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 16.109090719879283,
+    "signal_time": "15:00:00",
+    "signal_date": "2024-03-21 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.47133,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IDUSDT",
+    "buy_surge_ratio": 13.518695329376405,
+    "signal_time": "05:00:00",
+    "signal_date": "2024-03-21 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.3574,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RSRUSDT",
+    "buy_surge_ratio": 14.242030625064057,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-03-21 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.008407,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

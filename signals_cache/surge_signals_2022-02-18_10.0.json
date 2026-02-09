@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "NEOUSDT",
+    "buy_surge_ratio": 10.01464839473684,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-02-18 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 26.697,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ONTUSDT",
+    "buy_surge_ratio": 19.447765579323118,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-02-18 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.587,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

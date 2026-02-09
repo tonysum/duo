@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 15.30600680467397,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-09-28 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.643,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PEOPLEUSDT",
+    "buy_surge_ratio": 11.536168682733859,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-09-28 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02387,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SNXUSDT",
+    "buy_surge_ratio": 13.752624372069464,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-09-28 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.429,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

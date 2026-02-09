@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 10.011032568923254,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-03-02 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.6786,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 32.625157176148655,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-03-02 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.581,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

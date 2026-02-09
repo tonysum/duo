@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "BELUSDT",
+    "buy_surge_ratio": 12.102056358780791,
+    "signal_time": "23:00:00",
+    "signal_date": "2022-05-28 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.378,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

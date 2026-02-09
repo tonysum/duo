@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ENSUSDT",
+    "buy_surge_ratio": 25.213014815943417,
+    "signal_time": "19:00:00",
+    "signal_date": "2022-04-24 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 15.133,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 20.08467899389782,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-04-24 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.1107,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

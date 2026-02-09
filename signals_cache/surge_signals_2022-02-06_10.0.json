@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "1000SHIBUSDT",
+    "buy_surge_ratio": 18.82080675315494,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-02-06 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.026854,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 11.645231042693942,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-02-06 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08367,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRBUSDT",
+    "buy_surge_ratio": 10.113370041861854,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-02-06 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 24.42,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

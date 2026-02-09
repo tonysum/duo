@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 33.356468972686265,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-10-02 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03379,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BELUSDT",
+    "buy_surge_ratio": 11.969126517637246,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-10-02 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5792,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SFPUSDT",
+    "buy_surge_ratio": 15.615414238048745,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-10-02 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3709,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRXUSDT",
+    "buy_surge_ratio": 11.477516258115168,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-10-02 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06171,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

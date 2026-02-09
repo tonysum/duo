@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ICXUSDT",
+    "buy_surge_ratio": 10.613849695868046,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-04-22 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.318,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RVNUSDT",
+    "buy_surge_ratio": 17.23887554797132,
+    "signal_time": "15:00:00",
+    "signal_date": "2023-04-22 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02401,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SPELLUSDT",
+    "buy_surge_ratio": 12.529311812798358,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-04-22 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0006681,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

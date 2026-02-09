@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ICXUSDT",
+    "buy_surge_ratio": 59.30888834044353,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-10-19 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2324,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PEOPLEUSDT",
+    "buy_surge_ratio": 22.249576885760835,
+    "signal_time": "22:00:00",
+    "signal_date": "2022-10-19 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.01709,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ROSEUSDT",
+    "buy_surge_ratio": 10.02494444780744,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-10-19 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.05952,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SFPUSDT",
+    "buy_surge_ratio": 12.212606374968358,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-10-19 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3836,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

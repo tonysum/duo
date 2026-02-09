@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARKUSDT",
+    "buy_surge_ratio": 12.620394440602835,
+    "signal_time": "05:00:00",
+    "signal_date": "2023-10-27 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5408,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GASUSDT",
+    "buy_surge_ratio": 10.749528780034447,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-10-27 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.307,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NEOUSDT",
+    "buy_surge_ratio": 10.171604970152817,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-10-27 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 9.026,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USDCUSDT",
+    "buy_surge_ratio": 12.193824304157527,
+    "signal_time": "15:00:00",
+    "signal_date": "2023-10-27 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.99952,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

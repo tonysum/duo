@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "CKBUSDT",
+    "buy_surge_ratio": 21.23822653363578,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-05-03 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.003587,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CRVUSDT",
+    "buy_surge_ratio": 33.1598842368386,
+    "signal_time": "19:00:00",
+    "signal_date": "2023-05-03 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.959,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 17.292036000132356,
+    "signal_time": "00:00:00",
+    "signal_date": "2023-05-03 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.1127,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "CELRUSDT",
+    "buy_surge_ratio": 17.01106844645209,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-01-20 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.01367,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "COTIUSDT",
+    "buy_surge_ratio": 17.79796653607715,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-01-20 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.07871,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HBARUSDT",
+    "buy_surge_ratio": 15.440106592635544,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-01-20 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.07787,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SKLUSDT",
+    "buy_surge_ratio": 11.324135262363393,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-01-20 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03157,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

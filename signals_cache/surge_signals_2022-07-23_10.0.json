@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "MANAUSDT",
+    "buy_surge_ratio": 13.040685221371884,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-07-23 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.9867,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRBUSDT",
+    "buy_surge_ratio": 19.297800989397402,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-07-23 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 20.24,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

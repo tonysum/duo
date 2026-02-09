@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "BTCDOMUSDT",
+    "buy_surge_ratio": 17.85910316248106,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-01-21 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1110.4,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FILUSDT",
+    "buy_surge_ratio": 11.420831318398363,
+    "signal_time": "21:00:00",
+    "signal_date": "2022-01-21 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 22.062,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NKNUSDT",
+    "buy_surge_ratio": 10.295390454301325,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-01-21 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.24764,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XRPUSDT",
+    "buy_surge_ratio": 11.36247747894663,
+    "signal_time": "21:00:00",
+    "signal_date": "2022-01-21 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6313,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

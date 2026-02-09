@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ANKRUSDT",
+    "buy_surge_ratio": 25.512341070543865,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-03-06 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.07124,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 16.55953882225418,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-03-06 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.07198,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SFPUSDT",
+    "buy_surge_ratio": 13.907203517933214,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-03-06 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7477,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "YFIUSDT",
+    "buy_surge_ratio": 15.532828879044892,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-03-06 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 18684.0,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

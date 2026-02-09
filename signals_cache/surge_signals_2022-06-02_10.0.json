@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ONTUSDT",
+    "buy_surge_ratio": 15.09666663102126,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-06-02 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3141,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OPUSDT",
+    "buy_surge_ratio": 12.293053584291233,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-06-02 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.4454,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ENSUSDT",
+    "buy_surge_ratio": 10.826926282320047,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-12-09 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 9.889,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BEAMXUSDT",
+    "buy_surge_ratio": 11.245576143537432,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-12-09 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.018611,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USDCUSDT",
+    "buy_surge_ratio": 57.14989429673931,
+    "signal_time": "01:00:00",
+    "signal_date": "2023-12-09 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.99916,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

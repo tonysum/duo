@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "PHBUSDT",
+    "buy_surge_ratio": 10.988864426763898,
+    "signal_time": "15:00:00",
+    "signal_date": "2023-03-14 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.2849,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TUSDT",
+    "buy_surge_ratio": 10.785108505228473,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-03-14 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04112,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

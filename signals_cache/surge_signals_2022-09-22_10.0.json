@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "RSRUSDT",
+    "buy_surge_ratio": 13.679285487083224,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-09-22 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.006404,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

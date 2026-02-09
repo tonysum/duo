@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "SNXUSDT",
+    "buy_surge_ratio": 13.276955399183711,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-01-07 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.737,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SPELLUSDT",
+    "buy_surge_ratio": 22.208015132652275,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-01-07 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0005595,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 10.405566029227817,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-01-07 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2601,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

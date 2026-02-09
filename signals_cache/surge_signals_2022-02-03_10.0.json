@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "GALAUSDT",
+    "buy_surge_ratio": 23.464042732508435,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-02-03 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.18342,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HBARUSDT",
+    "buy_surge_ratio": 23.09783912352762,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-02-03 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2305,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 11.602536171240754,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-02-03 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5827,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "SFPUSDT",
+    "buy_surge_ratio": 25.25452096873285,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-02-14 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4951,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

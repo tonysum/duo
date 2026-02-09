@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 18.45680293042994,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-02-10 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.10484,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "EGLDUSDT",
+    "buy_surge_ratio": 11.182198321581826,
+    "signal_time": "02:00:00",
+    "signal_date": "2022-02-10 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 184.29,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OGNUSDT",
+    "buy_surge_ratio": 12.96274623994843,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-02-10 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4327,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "THETAUSDT",
+    "buy_surge_ratio": 12.32416458335363,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-02-10 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.806,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

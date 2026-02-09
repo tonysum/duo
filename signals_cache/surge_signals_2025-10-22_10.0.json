@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ERAUSDT",
+    "buy_surge_ratio": 11.587263840140606,
+    "signal_time": "21:00:00",
+    "signal_date": "2025-10-22 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3352,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BROCCOLIF3BUSDT",
+    "buy_surge_ratio": 28.888280609594418,
+    "signal_time": "13:00:00",
+    "signal_date": "2025-10-22 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02121,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FLUIDUSDT",
+    "buy_surge_ratio": 51.415505457746896,
+    "signal_time": "00:00:00",
+    "signal_date": "2025-10-22 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 4.572,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HYPERUSDT",
+    "buy_surge_ratio": 10.239313363752363,
+    "signal_time": "00:00:00",
+    "signal_date": "2025-10-22 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1943,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

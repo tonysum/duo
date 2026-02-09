@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 11.07421596290352,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-08-09 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.001,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CTSIUSDT",
+    "buy_surge_ratio": 11.0724151424676,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-08-09 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1832,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RLCUSDT",
+    "buy_surge_ratio": 14.506375365294984,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-08-09 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.0988,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRBUSDT",
+    "buy_surge_ratio": 12.86180879208583,
+    "signal_time": "19:00:00",
+    "signal_date": "2022-08-09 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 38.12,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

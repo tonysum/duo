@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ATOMUSDT",
+    "buy_surge_ratio": 13.903347317008969,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-05-20 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 11.781,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 18.480600632799995,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-05-20 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4691,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

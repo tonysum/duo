@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "GALAUSDT",
+    "buy_surge_ratio": 14.006066080045098,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-02-05 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2625,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NKNUSDT",
+    "buy_surge_ratio": 13.89548815805827,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-02-05 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.26617,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

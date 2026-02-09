@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "COTIUSDT",
+    "buy_surge_ratio": 10.52905012658022,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-08-02 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.11589,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "VETUSDT",
+    "buy_surge_ratio": 36.71960028720382,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-08-02 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02766,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

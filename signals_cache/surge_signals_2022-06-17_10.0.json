@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 11.60144215529862,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-06-17 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.12496,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IMXUSDT",
+    "buy_surge_ratio": 15.528837785506886,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-06-17 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7487,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OGNUSDT",
+    "buy_surge_ratio": 14.561421209315764,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-06-17 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2453,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SFPUSDT",
+    "buy_surge_ratio": 24.452513640750844,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-06-17 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3468,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

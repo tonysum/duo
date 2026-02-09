@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 13.716079485167702,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-12-14 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7682,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 15.550700781447116,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-12-14 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.346,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

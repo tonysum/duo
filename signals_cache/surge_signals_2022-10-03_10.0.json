@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "BELUSDT",
+    "buy_surge_ratio": 14.997579256987027,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-10-03 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6362,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "COTIUSDT",
+    "buy_surge_ratio": 12.54864671553898,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-10-03 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.12268,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 11.066286277674736,
+    "signal_time": "02:00:00",
+    "signal_date": "2022-10-03 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1205,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "EGLDUSDT",
+    "buy_surge_ratio": 15.596448526486721,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-10-03 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 52.42,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "OXTUSDT",
+    "buy_surge_ratio": 24.992168387916827,
+    "signal_time": "19:00:00",
+    "signal_date": "2023-08-18 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06245,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "YGGUSDT",
+    "buy_surge_ratio": 12.05850860770106,
+    "signal_time": "23:00:00",
+    "signal_date": "2023-08-18 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2688,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

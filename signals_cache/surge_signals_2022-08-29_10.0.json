@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "COMPUSDT",
+    "buy_surge_ratio": 11.399805084768879,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-08-29 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 44.07,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FLOWUSDT",
+    "buy_surge_ratio": 38.356179213603625,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-08-29 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.959,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IMXUSDT",
+    "buy_surge_ratio": 23.413752326588774,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-08-29 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.8356,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOSTUSDT",
+    "buy_surge_ratio": 78.74998164963061,
+    "signal_time": "03:00:00",
+    "signal_date": "2022-08-29 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.013863,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

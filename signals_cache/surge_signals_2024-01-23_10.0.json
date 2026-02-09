@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1000SATSUSDT",
+    "buy_surge_ratio": 10.394414411546842,
+    "signal_time": "09:00:00",
+    "signal_date": "2024-01-23 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0004246,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KAVAUSDT",
+    "buy_surge_ratio": 32.380981207840954,
+    "signal_time": "01:00:00",
+    "signal_date": "2024-01-23 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7314,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MOVRUSDT",
+    "buy_surge_ratio": 11.35081900642205,
+    "signal_time": "17:00:00",
+    "signal_date": "2024-01-23 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 22.177,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TWTUSDT",
+    "buy_surge_ratio": 15.937204041528377,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-01-23 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.0642,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

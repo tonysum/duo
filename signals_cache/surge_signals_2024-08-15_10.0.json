@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 19.29720622316906,
+    "signal_time": "00:00:00",
+    "signal_date": "2024-08-15 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03183,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BICOUSDT",
+    "buy_surge_ratio": 11.153452880648057,
+    "signal_time": "06:00:00",
+    "signal_date": "2024-08-15 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2371,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 23.626585413418653,
+    "signal_time": "08:00:00",
+    "signal_date": "2024-08-15 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3629,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TLMUSDT",
+    "buy_surge_ratio": 10.18495520397161,
+    "signal_time": "14:00:00",
+    "signal_date": "2024-08-15 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.009311,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

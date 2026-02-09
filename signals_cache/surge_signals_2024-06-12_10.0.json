@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 10.635856276123073,
+    "signal_time": "17:00:00",
+    "signal_date": "2024-06-12 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06425,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KSMUSDT",
+    "buy_surge_ratio": 11.297972366192111,
+    "signal_time": "12:00:00",
+    "signal_date": "2024-06-12 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 31.43,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LUNA2USDT",
+    "buy_surge_ratio": 24.47634057241118,
+    "signal_time": "17:00:00",
+    "signal_date": "2024-06-12 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5768,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRBUSDT",
+    "buy_surge_ratio": 12.590323915663877,
+    "signal_time": "15:00:00",
+    "signal_date": "2024-06-12 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 98.143,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

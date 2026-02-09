@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "BANDUSDT",
+    "buy_surge_ratio": 12.105779633696185,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-06-15 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.0401,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LQTYUSDT",
+    "buy_surge_ratio": 35.884117991589484,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-06-15 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.9114,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USDCUSDT",
+    "buy_surge_ratio": 75.1807543823953,
+    "signal_time": "05:00:00",
+    "signal_date": "2023-06-15 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.00259,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

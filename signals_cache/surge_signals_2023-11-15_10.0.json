@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARKMUSDT",
+    "buy_surge_ratio": 17.04347541008106,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-11-15 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5602,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BICOUSDT",
+    "buy_surge_ratio": 15.053213921782932,
+    "signal_time": "05:00:00",
+    "signal_date": "2023-11-15 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2969,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "JOEUSDT",
+    "buy_surge_ratio": 25.88166241322811,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-11-15 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4293,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KAVAUSDT",
+    "buy_surge_ratio": 10.127988520345511,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-11-15 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.8055,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

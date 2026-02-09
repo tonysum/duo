@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ANKRUSDT",
+    "buy_surge_ratio": 10.635197205138056,
+    "signal_time": "15:00:00",
+    "signal_date": "2023-03-13 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03395,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BNBUSDT",
+    "buy_surge_ratio": 10.469797277048057,
+    "signal_time": "04:00:00",
+    "signal_date": "2023-03-13 04:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 299.15,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CKBUSDT",
+    "buy_surge_ratio": 12.046686950038845,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-03-13 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.004119,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 10.441531144086104,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-03-13 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.17141,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

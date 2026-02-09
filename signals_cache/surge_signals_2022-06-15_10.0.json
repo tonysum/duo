@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 14.741519215899324,
+    "signal_time": "19:00:00",
+    "signal_date": "2022-06-15 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.356,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

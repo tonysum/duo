@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "AVAXUSDT",
+    "buy_surge_ratio": 17.18501877471038,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-01-11 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 13.91,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

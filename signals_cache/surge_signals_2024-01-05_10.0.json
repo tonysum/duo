@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 12.223414078306677,
+    "signal_time": "07:00:00",
+    "signal_date": "2024-01-05 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06873,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "POLYXUSDT",
+    "buy_surge_ratio": 12.593583866435173,
+    "signal_time": "11:00:00",
+    "signal_date": "2024-01-05 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1928,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRBUSDT",
+    "buy_surge_ratio": 17.00665235677336,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-01-05 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 149.213,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

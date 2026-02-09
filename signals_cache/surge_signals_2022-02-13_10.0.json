@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "DOGEUSDT",
+    "buy_surge_ratio": 11.756114814777128,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-02-13 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.15116,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OGNUSDT",
+    "buy_surge_ratio": 18.24704433686589,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-02-13 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4007,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ONTUSDT",
+    "buy_surge_ratio": 11.868422411660426,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-02-13 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5379,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARUSDT",
+    "buy_surge_ratio": 12.498151746179133,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-11-19 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 8.915,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NMRUSDT",
+    "buy_surge_ratio": 25.800363204535763,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-11-19 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 14.52,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PHBUSDT",
+    "buy_surge_ratio": 14.460207247293397,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-11-19 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7375,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SKLUSDT",
+    "buy_surge_ratio": 31.618312619589428,
+    "signal_time": "19:00:00",
+    "signal_date": "2023-11-19 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04185,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

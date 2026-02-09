@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "DOGEUSDT",
+    "buy_surge_ratio": 23.414362052725494,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-01-11 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.16,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

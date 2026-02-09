@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "1000LUNCUSDT",
+    "buy_surge_ratio": 11.788545774335475,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-02-28 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1635,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IMXUSDT",
+    "buy_surge_ratio": 17.912195529442887,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-02-28 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.0534,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LPTUSDT",
+    "buy_surge_ratio": 11.11424555069981,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-02-28 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 7.503,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

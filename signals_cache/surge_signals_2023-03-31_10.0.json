@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ANKRUSDT",
+    "buy_surge_ratio": 12.703276459165334,
+    "signal_time": "10:00:00",
+    "signal_date": "2023-03-31 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03376,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HBARUSDT",
+    "buy_surge_ratio": 11.418981929957862,
+    "signal_time": "01:00:00",
+    "signal_date": "2023-03-31 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.07189,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SPELLUSDT",
+    "buy_surge_ratio": 17.158602978502042,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-03-31 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0008171,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 15.037922198033366,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-03-31 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2554,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

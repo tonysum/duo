@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "PEOPLEUSDT",
+    "buy_surge_ratio": 15.166475386346963,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-11-11 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03169,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

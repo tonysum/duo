@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ASTRUSDT",
+    "buy_surge_ratio": 10.667540466158167,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-03-05 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06895,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ATAUSDT",
+    "buy_surge_ratio": 23.83207306842139,
+    "signal_time": "19:00:00",
+    "signal_date": "2023-03-05 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1608,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CELOUSDT",
+    "buy_surge_ratio": 21.802039007779022,
+    "signal_time": "00:00:00",
+    "signal_date": "2023-03-05 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.699,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "JASMYUSDT",
+    "buy_surge_ratio": 21.20177185415292,
+    "signal_time": "23:00:00",
+    "signal_date": "2023-03-05 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.005352,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

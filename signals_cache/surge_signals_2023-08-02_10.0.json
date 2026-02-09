@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "CELOUSDT",
+    "buy_surge_ratio": 16.196523601068346,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-08-02 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.514,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HBARUSDT",
+    "buy_surge_ratio": 30.326593550998027,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-08-02 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.05234,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KNCUSDT",
+    "buy_surge_ratio": 14.585747288032078,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-08-02 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7493,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

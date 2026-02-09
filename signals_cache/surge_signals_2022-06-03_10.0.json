@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "BELUSDT",
+    "buy_surge_ratio": 11.349998100140976,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-06-03 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.9157,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTAUSDT",
+    "buy_surge_ratio": 10.321835996554592,
+    "signal_time": "02:00:00",
+    "signal_date": "2022-06-03 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3725,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

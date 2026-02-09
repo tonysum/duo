@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "CELOUSDT",
+    "buy_surge_ratio": 11.69840440412101,
+    "signal_time": "01:00:00",
+    "signal_date": "2023-08-03 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.544,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LQTYUSDT",
+    "buy_surge_ratio": 15.722943876616847,
+    "signal_time": "22:00:00",
+    "signal_date": "2023-08-03 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.0559,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

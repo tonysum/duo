@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARKUSDT",
+    "buy_surge_ratio": 11.923926476230193,
+    "signal_time": "14:00:00",
+    "signal_date": "2025-04-08 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3608,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BANUSDT",
+    "buy_surge_ratio": 23.192925148919723,
+    "signal_time": "06:00:00",
+    "signal_date": "2025-04-08 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0437,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CAKEUSDT",
+    "buy_surge_ratio": 11.406858159590934,
+    "signal_time": "09:00:00",
+    "signal_date": "2025-04-08 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.7544,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LPTUSDT",
+    "buy_surge_ratio": 10.420839557665397,
+    "signal_time": "15:00:00",
+    "signal_date": "2025-04-08 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.965,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

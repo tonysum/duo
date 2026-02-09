@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "COMPUSDT",
+    "buy_surge_ratio": 13.4211354613449,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-08-30 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 50.9,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "INJUSDT",
+    "buy_surge_ratio": 36.31722194161015,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-08-30 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.531,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRBUSDT",
+    "buy_surge_ratio": 46.20990273116016,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-08-30 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 23.07,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRXUSDT",
+    "buy_surge_ratio": 18.949699138605776,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-08-30 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06624,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

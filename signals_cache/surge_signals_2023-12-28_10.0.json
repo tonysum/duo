@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "AUCTIONUSDT",
+    "buy_surge_ratio": 10.453947422766442,
+    "signal_time": "04:00:00",
+    "signal_date": "2023-12-28 04:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 38.35,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HOTUSDT",
+    "buy_surge_ratio": 17.272595880540305,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-12-28 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.00241,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ICPUSDT",
+    "buy_surge_ratio": 14.241587811044466,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-12-28 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 10.366,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 11.53065258325618,
+    "signal_time": "05:00:00",
+    "signal_date": "2023-12-28 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3837,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

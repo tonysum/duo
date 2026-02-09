@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ATAUSDT",
+    "buy_surge_ratio": 10.188882935760322,
+    "signal_time": "14:00:00",
+    "signal_date": "2024-09-06 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0739,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RIFUSDT",
+    "buy_surge_ratio": 10.109934909472376,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-09-06 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.07263,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "WAXPUSDT",
+    "buy_surge_ratio": 14.661193599187262,
+    "signal_time": "06:00:00",
+    "signal_date": "2024-09-06 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02947,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

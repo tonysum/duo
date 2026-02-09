@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "SNXUSDT",
+    "buy_surge_ratio": 17.427413969668745,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-06-19 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.972,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

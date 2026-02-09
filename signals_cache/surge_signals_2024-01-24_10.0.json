@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARKUSDT",
+    "buy_surge_ratio": 10.696714562232962,
+    "signal_time": "12:00:00",
+    "signal_date": "2024-01-24 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7953,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 10.777089412854439,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-01-24 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2421,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTAUSDT",
+    "buy_surge_ratio": 14.669830326029956,
+    "signal_time": "15:00:00",
+    "signal_date": "2024-01-24 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2261,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SKLUSDT",
+    "buy_surge_ratio": 15.943182746279934,
+    "signal_time": "19:00:00",
+    "signal_date": "2024-01-24 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08019,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

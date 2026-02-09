@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ATAUSDT",
+    "buy_surge_ratio": 18.34195101348825,
+    "signal_time": "19:00:00",
+    "signal_date": "2023-12-21 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1035,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BSVUSDT",
+    "buy_surge_ratio": 19.9418579001507,
+    "signal_time": "15:00:00",
+    "signal_date": "2023-12-21 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 49.25,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CAKEUSDT",
+    "buy_surge_ratio": 84.79762770934438,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-12-21 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.665,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 20.68224180408633,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-12-21 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.0775,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "PYTHUSDT",
+    "buy_surge_ratio": 12.3712250165953,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-05-19 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3808,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "REZUSDT",
+    "buy_surge_ratio": 15.431637200478345,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-05-19 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1059,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STEEMUSDT",
+    "buy_surge_ratio": 21.438735421730797,
+    "signal_time": "08:00:00",
+    "signal_date": "2024-05-19 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.27365,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

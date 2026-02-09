@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "DASHUSDT",
+    "buy_surge_ratio": 11.046802619201475,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-01-24 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 84.95,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOSTUSDT",
+    "buy_surge_ratio": 14.480135700706144,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-01-24 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.020539,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

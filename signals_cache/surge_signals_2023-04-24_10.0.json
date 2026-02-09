@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 62.60774620106354,
+    "signal_time": "00:00:00",
+    "signal_date": "2023-04-24 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.2435,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NEOUSDT",
+    "buy_surge_ratio": 15.626479608961318,
+    "signal_time": "00:00:00",
+    "signal_date": "2023-04-24 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 11.003,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

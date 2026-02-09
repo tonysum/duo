@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "IMXUSDT",
+    "buy_surge_ratio": 42.685675739119894,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-03-07 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.4454,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 23.804812320522224,
+    "signal_time": "02:00:00",
+    "signal_date": "2022-03-07 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4682,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

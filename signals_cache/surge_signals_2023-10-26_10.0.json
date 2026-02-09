@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ENJUSDT",
+    "buy_surge_ratio": 10.383089933915405,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-10-26 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2735,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LQTYUSDT",
+    "buy_surge_ratio": 11.049184137297983,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-10-26 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.8678,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "WAXPUSDT",
+    "buy_surge_ratio": 35.392135861960355,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-10-26 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0542,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

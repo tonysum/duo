@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "1000CHEEMSUSDT",
+    "buy_surge_ratio": 11.640183260551535,
+    "signal_time": "09:00:00",
+    "signal_date": "2025-01-20 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0008801,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BTCUSDT",
+    "buy_surge_ratio": 10.169976959718381,
+    "signal_time": "17:00:00",
+    "signal_date": "2025-01-20 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 102941.4,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SUNUSDT",
+    "buy_surge_ratio": 16.411198577238395,
+    "signal_time": "18:00:00",
+    "signal_date": "2025-01-20 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.021849,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "C98USDT",
+    "buy_surge_ratio": 19.648285335066923,
+    "signal_time": "21:00:00",
+    "signal_date": "2022-05-21 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6219,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SFPUSDT",
+    "buy_surge_ratio": 14.145828414686502,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-05-21 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4072,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

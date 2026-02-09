@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ARKUSDT",
+    "buy_surge_ratio": 10.027070216220823,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-11-12 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.5419,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ICXUSDT",
+    "buy_surge_ratio": 15.113599292707175,
+    "signal_time": "02:00:00",
+    "signal_date": "2023-11-12 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3251,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOSTUSDT",
+    "buy_surge_ratio": 68.78326191364226,
+    "signal_time": "00:00:00",
+    "signal_date": "2023-11-12 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.010134,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

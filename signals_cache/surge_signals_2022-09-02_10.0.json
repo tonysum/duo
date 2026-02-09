@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "1INCHUSDT",
+    "buy_surge_ratio": 12.603751339925404,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-09-02 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7246,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "YFIUSDT",
+    "buy_surge_ratio": 10.889651416536866,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-09-02 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 10123.0,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

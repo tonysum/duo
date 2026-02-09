@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 29.926047540520525,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-04-25 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03851,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOSTUSDT",
+    "buy_surge_ratio": 22.14201529395139,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-04-25 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.01032,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 18.020118503779887,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-06-07 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.14167,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LPTUSDT",
+    "buy_surge_ratio": 10.372891291729395,
+    "signal_time": "03:00:00",
+    "signal_date": "2023-06-07 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 5.415,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 162.73715027702673,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-06-07 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.31,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

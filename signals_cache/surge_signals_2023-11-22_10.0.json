@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 26.747811023592142,
+    "signal_time": "17:00:00",
+    "signal_date": "2023-11-22 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02445,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KNCUSDT",
+    "buy_surge_ratio": 50.828311986081545,
+    "signal_time": "23:00:00",
+    "signal_date": "2023-11-22 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7265,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "UNIUSDT",
+    "buy_surge_ratio": 10.130283822198102,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-11-22 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 5.761,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

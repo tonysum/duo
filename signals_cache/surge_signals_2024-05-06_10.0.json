@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "EGLDUSDT",
+    "buy_surge_ratio": 15.807050629235116,
+    "signal_time": "00:00:00",
+    "signal_date": "2024-05-06 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 42.77,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RLCUSDT",
+    "buy_surge_ratio": 17.084239426617973,
+    "signal_time": "07:00:00",
+    "signal_date": "2024-05-06 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.1334,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USTCUSDT",
+    "buy_surge_ratio": 13.26421468902158,
+    "signal_time": "01:00:00",
+    "signal_date": "2024-05-06 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02641,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XRPUSDT",
+    "buy_surge_ratio": 17.17696607477906,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-05-06 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5529,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

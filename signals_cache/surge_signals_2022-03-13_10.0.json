@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "GALAUSDT",
+    "buy_surge_ratio": 11.50449676956058,
+    "signal_time": "02:00:00",
+    "signal_date": "2022-03-13 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.23621,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GRTUSDT",
+    "buy_surge_ratio": 10.193939781175843,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-03-13 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.35011,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MANAUSDT",
+    "buy_surge_ratio": 10.436113254060743,
+    "signal_time": "02:00:00",
+    "signal_date": "2022-03-13 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.4129,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OGNUSDT",
+    "buy_surge_ratio": 15.764784965742908,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-03-13 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2771,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

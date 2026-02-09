@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ENSUSDT",
+    "buy_surge_ratio": 31.447502847374686,
+    "signal_time": "17:00:00",
+    "signal_date": "2023-09-01 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 7.284,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ARKMUSDT",
+    "buy_surge_ratio": 14.653241589641135,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-09-01 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.476,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BELUSDT",
+    "buy_surge_ratio": 57.170648875399344,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-09-01 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.604,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KAVAUSDT",
+    "buy_surge_ratio": 16.856844009895063,
+    "signal_time": "15:00:00",
+    "signal_date": "2023-09-01 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6586,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

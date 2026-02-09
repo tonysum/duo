@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ICXUSDT",
+    "buy_surge_ratio": 21.647880640078967,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-04-01 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.0471,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KAVAUSDT",
+    "buy_surge_ratio": 25.6132231857047,
+    "signal_time": "19:00:00",
+    "signal_date": "2022-04-01 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 4.6332,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

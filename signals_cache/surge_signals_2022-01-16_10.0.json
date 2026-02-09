@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "AXSUSDT",
+    "buy_surge_ratio": 20.83181601307032,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-01-16 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 81.24,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MANAUSDT",
+    "buy_surge_ratio": 13.454346961781908,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-01-16 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.1462,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PEOPLEUSDT",
+    "buy_surge_ratio": 10.129170220427683,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-01-16 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08177,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 10.510010894538464,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-01-16 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7574,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

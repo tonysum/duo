@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "1000SATSUSDT",
+    "buy_surge_ratio": 12.458983686373525,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-04-20 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0003527,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TUSDT",
+    "buy_surge_ratio": 11.384628531298238,
+    "signal_time": "00:00:00",
+    "signal_date": "2024-04-20 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03445,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USTCUSDT",
+    "buy_surge_ratio": 12.039539107401321,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-04-20 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02041,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

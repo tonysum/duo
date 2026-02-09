@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "KSMUSDT",
+    "buy_surge_ratio": 21.970596402174642,
+    "signal_time": "22:00:00",
+    "signal_date": "2022-05-15 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 74.2,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

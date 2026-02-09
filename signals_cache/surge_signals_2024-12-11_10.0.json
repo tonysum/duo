@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "MEUSDT",
+    "buy_surge_ratio": 14.742623037606945,
+    "signal_time": "01:00:00",
+    "signal_date": "2024-12-11 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 7.191,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ORCAUSDT",
+    "buy_surge_ratio": 10.324213823315773,
+    "signal_time": "09:00:00",
+    "signal_date": "2024-12-11 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 6.267,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RAYSOLUSDT",
+    "buy_surge_ratio": 14.68837671278875,
+    "signal_time": "10:00:00",
+    "signal_date": "2024-12-11 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 5.4829,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVGUSDT",
+    "buy_surge_ratio": 12.418617393002684,
+    "signal_time": "15:00:00",
+    "signal_date": "2024-12-11 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0140246,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

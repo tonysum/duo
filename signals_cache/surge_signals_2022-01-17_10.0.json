@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "COTIUSDT",
+    "buy_surge_ratio": 12.216097988633644,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-01-17 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.36318,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GTCUSDT",
+    "buy_surge_ratio": 11.034525112060141,
+    "signal_time": "05:00:00",
+    "signal_date": "2022-01-17 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 11.128,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

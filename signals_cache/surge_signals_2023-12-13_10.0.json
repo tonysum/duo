@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "COTIUSDT",
+    "buy_surge_ratio": 13.566271985463263,
+    "signal_time": "15:00:00",
+    "signal_date": "2023-12-13 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0635,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTAUSDT",
+    "buy_surge_ratio": 11.746106546337566,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-12-13 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2716,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 10.12612202158761,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-12-13 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7557,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "WLDUSDT",
+    "buy_surge_ratio": 23.244098517124332,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-12-13 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.4582,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "BTCDOMUSDT",
+    "buy_surge_ratio": 10.911588461632196,
+    "signal_time": "22:00:00",
+    "signal_date": "2022-10-23 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1302.8,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LUNA2USDT",
+    "buy_surge_ratio": 14.489979526741777,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-10-23 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.4884,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NEOUSDT",
+    "buy_surge_ratio": 11.58597183159848,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-10-23 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 8.106,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STGUSDT",
+    "buy_surge_ratio": 20.539155994455115,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-10-23 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4955,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

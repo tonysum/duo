@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "GMXUSDT",
+    "buy_surge_ratio": 12.967012613843972,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-03-11 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 54.14,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRUUSDT",
+    "buy_surge_ratio": 15.478796771629343,
+    "signal_time": "05:00:00",
+    "signal_date": "2023-03-11 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.13576,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

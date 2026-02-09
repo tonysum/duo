@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "NKNUSDT",
+    "buy_surge_ratio": 13.754221896481411,
+    "signal_time": "23:00:00",
+    "signal_date": "2022-01-20 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.25279,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OGNUSDT",
+    "buy_surge_ratio": 24.14349962468857,
+    "signal_time": "22:00:00",
+    "signal_date": "2022-01-20 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4379,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "BANDUSDT",
+    "buy_surge_ratio": 21.719535058365295,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-12-29 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.4617,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 22.144439709299743,
+    "signal_time": "02:00:00",
+    "signal_date": "2022-12-29 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08183,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ICXUSDT",
+    "buy_surge_ratio": 16.121690590557353,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-12-29 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1441,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SOLUSDT",
+    "buy_surge_ratio": 10.564322222294852,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-12-29 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 8.245,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

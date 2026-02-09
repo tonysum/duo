@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 11.815004881378025,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-04-15 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 4.313,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DENTUSDT",
+    "buy_surge_ratio": 13.256248047047668,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-04-15 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.002888,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XLMUSDT",
+    "buy_surge_ratio": 16.37175324891394,
+    "signal_time": "03:00:00",
+    "signal_date": "2022-04-15 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.20957,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XRPUSDT",
+    "buy_surge_ratio": 11.785693455946864,
+    "signal_time": "04:00:00",
+    "signal_date": "2022-04-15 04:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7824,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

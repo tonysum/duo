@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ARKUSDT",
+    "buy_surge_ratio": 10.075684832132014,
+    "signal_time": "00:00:00",
+    "signal_date": "2023-12-15 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.0316,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NMRUSDT",
+    "buy_surge_ratio": 10.650522107931554,
+    "signal_time": "06:00:00",
+    "signal_date": "2023-12-15 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 15.9,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OGNUSDT",
+    "buy_surge_ratio": 29.88054479838191,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-12-15 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1548,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

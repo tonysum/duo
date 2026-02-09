@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "DENTUSDT",
+    "buy_surge_ratio": 40.20640348723861,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-08-03 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.001093,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 16.384829500802073,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-08-03 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03605,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RLCUSDT",
+    "buy_surge_ratio": 17.886442814115988,
+    "signal_time": "03:00:00",
+    "signal_date": "2022-08-03 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.1151,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

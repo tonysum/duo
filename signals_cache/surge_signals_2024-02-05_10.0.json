@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ENSUSDT",
+    "buy_surge_ratio": 15.379466288277566,
+    "signal_time": "14:00:00",
+    "signal_date": "2024-02-05 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 18.9,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "AXSUSDT",
+    "buy_surge_ratio": 14.80969119593822,
+    "signal_time": "09:00:00",
+    "signal_date": "2024-02-05 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 6.965,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "COTIUSDT",
+    "buy_surge_ratio": 12.309186647292808,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-02-05 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.05965,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USDCUSDT",
+    "buy_surge_ratio": 21.46431197147788,
+    "signal_time": "03:00:00",
+    "signal_date": "2024-02-05 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.00022,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

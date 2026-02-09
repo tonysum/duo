@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ALICEUSDT",
+    "buy_surge_ratio": 10.516576855705665,
+    "signal_time": "22:00:00",
+    "signal_date": "2022-04-16 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 6.753,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FILUSDT",
+    "buy_surge_ratio": 11.340455875782974,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-04-16 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 19.783,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "QTUMUSDT",
+    "buy_surge_ratio": 31.200341611088042,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-04-16 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 7.147,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RSRUSDT",
+    "buy_surge_ratio": 10.558386158787917,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-04-16 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.014216,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

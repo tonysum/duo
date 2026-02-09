@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "DRIFTUSDT",
+    "buy_surge_ratio": 13.991793538817522,
+    "signal_time": "02:00:00",
+    "signal_date": "2025-01-14 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.1762,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MOCAUSDT",
+    "buy_surge_ratio": 14.67952686285902,
+    "signal_time": "00:00:00",
+    "signal_date": "2025-01-14 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2267,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

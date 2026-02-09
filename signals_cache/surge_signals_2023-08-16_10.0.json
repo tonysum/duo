@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "BNTUSDT",
+    "buy_surge_ratio": 13.053727370724754,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-08-16 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4578,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RSRUSDT",
+    "buy_surge_ratio": 14.876786738021151,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-08-16 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.002154,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRXUSDT",
+    "buy_surge_ratio": 11.096227187895128,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-08-16 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.07483,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

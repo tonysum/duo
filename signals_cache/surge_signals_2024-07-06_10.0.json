@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "AXLUSDT",
+    "buy_surge_ratio": 12.0293179976446,
+    "signal_time": "15:00:00",
+    "signal_date": "2024-07-06 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6181,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVSUSDT",
+    "buy_surge_ratio": 14.072294124813736,
+    "signal_time": "11:00:00",
+    "signal_date": "2024-07-06 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 5.669,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

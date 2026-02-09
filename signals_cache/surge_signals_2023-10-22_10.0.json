@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "AGLDUSDT",
+    "buy_surge_ratio": 14.679240119129556,
+    "signal_time": "17:00:00",
+    "signal_date": "2023-10-22 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7693,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ALICEUSDT",
+    "buy_surge_ratio": 11.129234882055723,
+    "signal_time": "04:00:00",
+    "signal_date": "2023-10-22 04:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.731,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TLMUSDT",
+    "buy_surge_ratio": 20.45692790076117,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-10-22 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.01022,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "JASMYUSDT",
+    "buy_surge_ratio": 12.43258671296854,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-10-01 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.006733,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RSRUSDT",
+    "buy_surge_ratio": 20.120081305800298,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-10-01 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.009478,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SFPUSDT",
+    "buy_surge_ratio": 10.911389528232613,
+    "signal_time": "21:00:00",
+    "signal_date": "2022-10-01 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3651,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SPELLUSDT",
+    "buy_surge_ratio": 30.899267329196107,
+    "signal_time": "19:00:00",
+    "signal_date": "2022-10-01 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.001053,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

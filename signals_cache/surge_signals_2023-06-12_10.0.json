@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "BNBUSDT",
+    "buy_surge_ratio": 10.199250485585269,
+    "signal_time": "02:00:00",
+    "signal_date": "2023-06-12 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 223.97,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RUNEUSDT",
+    "buy_surge_ratio": 12.07595788543684,
+    "signal_time": "19:00:00",
+    "signal_date": "2023-06-12 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.839,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

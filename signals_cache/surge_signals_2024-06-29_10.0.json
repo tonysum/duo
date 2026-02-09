@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 15.09801096086723,
+    "signal_time": "21:00:00",
+    "signal_date": "2024-06-29 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0446,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 11.154057378354175,
+    "signal_time": "11:00:00",
+    "signal_date": "2024-06-29 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.1452,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NTRNUSDT",
+    "buy_surge_ratio": 10.416758183048891,
+    "signal_time": "09:00:00",
+    "signal_date": "2024-06-29 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4874,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "POWRUSDT",
+    "buy_surge_ratio": 16.672573289748883,
+    "signal_time": "19:00:00",
+    "signal_date": "2024-06-29 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2092,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

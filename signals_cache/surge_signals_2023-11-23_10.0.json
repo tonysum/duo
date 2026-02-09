@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "GASUSDT",
+    "buy_surge_ratio": 10.786628603507278,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-11-23 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 8.356,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NTRNUSDT",
+    "buy_surge_ratio": 12.826819874262343,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-11-23 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5328,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SPELLUSDT",
+    "buy_surge_ratio": 32.444953356873064,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-11-23 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0005095,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRUUSDT",
+    "buy_surge_ratio": 10.840622894698571,
+    "signal_time": "22:00:00",
+    "signal_date": "2023-11-23 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.05492,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

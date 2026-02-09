@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "RSRUSDT",
+    "buy_surge_ratio": 12.817270541311307,
+    "signal_time": "20:00:00",
+    "signal_date": "2024-03-06 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.006292,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

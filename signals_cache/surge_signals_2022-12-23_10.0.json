@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ANKRUSDT",
+    "buy_surge_ratio": 13.858780293825602,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-12-23 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.01778,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 10.402687489174882,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-12-23 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.01981,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MANAUSDT",
+    "buy_surge_ratio": 34.23782160089986,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-12-23 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3272,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 10.911402543549181,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-12-23 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7526,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1000RATSUSDT",
+    "buy_surge_ratio": 11.297157325390033,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-12-25 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.42612,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "HOOKUSDT",
+    "buy_surge_ratio": 11.252668941762009,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-12-25 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.3217,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ICXUSDT",
+    "buy_surge_ratio": 11.200262558119514,
+    "signal_time": "00:00:00",
+    "signal_date": "2023-12-25 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2689,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USDCUSDT",
+    "buy_surge_ratio": 17.635082080535526,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-12-25 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.99927,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

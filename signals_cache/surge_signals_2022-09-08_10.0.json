@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ANKRUSDT",
+    "buy_surge_ratio": 12.746634480309405,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-09-08 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03465,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FLOWUSDT",
+    "buy_surge_ratio": 13.4050821938299,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-09-08 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.936,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LPTUSDT",
+    "buy_surge_ratio": 11.505754259642575,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-09-08 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 9.929,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 15.617432281958056,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-09-08 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.2114,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

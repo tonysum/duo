@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "1INCHUSDT",
+    "buy_surge_ratio": 21.521648727759885,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-01-13 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.4086,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CTSIUSDT",
+    "buy_surge_ratio": 10.019755423033732,
+    "signal_time": "01:00:00",
+    "signal_date": "2022-01-13 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7215,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XMRUSDT",
+    "buy_surge_ratio": 11.352580030005727,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-01-13 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 221.83,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

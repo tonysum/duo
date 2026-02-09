@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 14.862839464536693,
+    "signal_time": "10:00:00",
+    "signal_date": "2024-10-02 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03489,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "WUSDT",
+    "buy_surge_ratio": 11.377963712325434,
+    "signal_time": "06:00:00",
+    "signal_date": "2024-10-02 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3753,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

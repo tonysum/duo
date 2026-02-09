@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "LPTUSDT",
+    "buy_surge_ratio": 10.75039188087844,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-03-17 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 6.148,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ONTUSDT",
+    "buy_surge_ratio": 41.787437685544774,
+    "signal_time": "19:00:00",
+    "signal_date": "2023-03-17 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2482,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

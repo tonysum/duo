@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ALGOUSDT",
+    "buy_surge_ratio": 13.236347027716794,
+    "signal_time": "05:00:00",
+    "signal_date": "2022-09-19 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3136,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "INJUSDT",
+    "buy_surge_ratio": 12.501003134626343,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-09-19 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.606,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

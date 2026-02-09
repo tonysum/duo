@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "IOSTUSDT",
+    "buy_surge_ratio": 16.907880329967647,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-04-20 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.031283,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 18.438016048612393,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-04-20 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.3483,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SUSHIUSDT",
+    "buy_surge_ratio": 19.302813164569187,
+    "signal_time": "22:00:00",
+    "signal_date": "2022-04-20 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.635,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 17.219790634806397,
+    "signal_time": "19:00:00",
+    "signal_date": "2022-04-20 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7339,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

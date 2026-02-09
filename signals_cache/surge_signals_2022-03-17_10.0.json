@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ENSUSDT",
+    "buy_surge_ratio": 15.322275995048019,
+    "signal_time": "06:00:00",
+    "signal_date": "2022-03-17 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 16.134,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CELOUSDT",
+    "buy_surge_ratio": 52.842050450103955,
+    "signal_time": "02:00:00",
+    "signal_date": "2022-03-17 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.137,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

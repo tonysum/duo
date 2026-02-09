@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 11.473661541706967,
+    "signal_time": "15:00:00",
+    "signal_date": "2023-08-20 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.10043,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SFPUSDT",
+    "buy_surge_ratio": 12.006520667349653,
+    "signal_time": "18:00:00",
+    "signal_date": "2023-08-20 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4804,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRUUSDT",
+    "buy_surge_ratio": 10.151335205407232,
+    "signal_time": "02:00:00",
+    "signal_date": "2023-08-20 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03089,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XLMUSDT",
+    "buy_surge_ratio": 11.5938236677081,
+    "signal_time": "10:00:00",
+    "signal_date": "2023-08-20 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.13174,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

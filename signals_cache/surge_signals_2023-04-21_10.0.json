@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "BNBUSDT",
+    "buy_surge_ratio": 10.49367278073257,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-04-21 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 329.85,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "COTIUSDT",
+    "buy_surge_ratio": 12.81536812412465,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-04-21 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.09439,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "YFIUSDT",
+    "buy_surge_ratio": 17.841054549793483,
+    "signal_time": "15:00:00",
+    "signal_date": "2023-04-21 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 8560.0,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

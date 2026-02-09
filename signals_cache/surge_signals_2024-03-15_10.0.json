@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 15.78803882096689,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-03-15 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.10226,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

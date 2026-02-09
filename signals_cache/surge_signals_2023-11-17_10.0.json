@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "HBARUSDT",
+    "buy_surge_ratio": 11.972419376531517,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-11-17 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06542,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PENDLEUSDT",
+    "buy_surge_ratio": 14.013347042021254,
+    "signal_time": "00:00:00",
+    "signal_date": "2023-11-17 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.1009,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 16.147804415554717,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-11-17 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7304,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USDCUSDT",
+    "buy_surge_ratio": 12.151230465336731,
+    "signal_time": "01:00:00",
+    "signal_date": "2023-11-17 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.99958,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

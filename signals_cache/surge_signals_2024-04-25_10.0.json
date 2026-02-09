@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "AUCTIONUSDT",
+    "buy_surge_ratio": 17.68012316219665,
+    "signal_time": "08:00:00",
+    "signal_date": "2024-04-25 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 17.095,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LSKUSDT",
+    "buy_surge_ratio": 63.91207789665423,
+    "signal_time": "06:00:00",
+    "signal_date": "2024-04-25 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.7564,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "WUSDT",
+    "buy_surge_ratio": 10.440444571237471,
+    "signal_time": "15:00:00",
+    "signal_date": "2024-04-25 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6502,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZETAUSDT",
+    "buy_surge_ratio": 10.431193692431435,
+    "signal_time": "15:00:00",
+    "signal_date": "2024-04-25 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.3487,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

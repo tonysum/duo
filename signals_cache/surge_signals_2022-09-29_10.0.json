@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ATAUSDT",
+    "buy_surge_ratio": 27.492654898569878,
+    "signal_time": "23:00:00",
+    "signal_date": "2022-09-29 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1491,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FLOWUSDT",
+    "buy_surge_ratio": 57.07459778931983,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-09-29 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.754,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RVNUSDT",
+    "buy_surge_ratio": 11.406914795726735,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-09-29 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03665,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XLMUSDT",
+    "buy_surge_ratio": 14.153488005789434,
+    "signal_time": "21:00:00",
+    "signal_date": "2022-09-29 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.11788,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

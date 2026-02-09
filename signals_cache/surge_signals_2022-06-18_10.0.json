@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 11.337957399340363,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-06-18 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.341,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ONTUSDT",
+    "buy_surge_ratio": 25.193928745916054,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-06-18 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2034,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RLCUSDT",
+    "buy_surge_ratio": 11.295355487432934,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-06-18 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6371,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

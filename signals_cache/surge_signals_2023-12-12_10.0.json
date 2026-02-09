@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 15.65609739654092,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-12-12 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.6913,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CTSIUSDT",
+    "buy_surge_ratio": 15.6691715141237,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-12-12 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1828,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOSTUSDT",
+    "buy_surge_ratio": 13.845820021905434,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-12-12 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.010187,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "NTRNUSDT",
+    "buy_surge_ratio": 10.774811022001867,
+    "signal_time": "09:00:00",
+    "signal_date": "2023-12-12 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.7408,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

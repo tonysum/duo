@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "CELRUSDT",
+    "buy_surge_ratio": 13.50062283020255,
+    "signal_time": "22:00:00",
+    "signal_date": "2024-12-31 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.01919,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DRIFTUSDT",
+    "buy_surge_ratio": 13.013969506208543,
+    "signal_time": "07:00:00",
+    "signal_date": "2024-12-31 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.4132,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 15.930848311416065,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-07-04 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03981,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 15.895799451507749,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-07-04 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.127,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "JASMYUSDT",
+    "buy_surge_ratio": 36.60827744869643,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-07-04 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.00992,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

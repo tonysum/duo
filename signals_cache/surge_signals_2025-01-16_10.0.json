@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 12.690495183977633,
+    "signal_time": "01:00:00",
+    "signal_date": "2025-01-16 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03766,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LTCUSDT",
+    "buy_surge_ratio": 13.960949081336201,
+    "signal_time": "15:00:00",
+    "signal_date": "2025-01-16 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 126.52,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SPELLUSDT",
+    "buy_surge_ratio": 21.97197660264726,
+    "signal_time": "16:00:00",
+    "signal_date": "2025-01-16 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0007975,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "SUNUSDT",
+    "buy_surge_ratio": 13.377038883024156,
+    "signal_time": "23:00:00",
+    "signal_date": "2025-01-16 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.023066,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

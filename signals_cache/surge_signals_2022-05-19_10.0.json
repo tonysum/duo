@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "CRVUSDT",
+    "buy_surge_ratio": 23.04215912202264,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-05-19 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.109,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KAVAUSDT",
+    "buy_surge_ratio": 14.396566557297124,
+    "signal_time": "19:00:00",
+    "signal_date": "2022-05-19 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.471,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

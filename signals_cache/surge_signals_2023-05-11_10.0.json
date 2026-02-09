@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "HBARUSDT",
+    "buy_surge_ratio": 10.598164394697717,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-05-11 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.05189,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TUSDT",
+    "buy_surge_ratio": 28.616038406285853,
+    "signal_time": "11:00:00",
+    "signal_date": "2023-05-11 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0298,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

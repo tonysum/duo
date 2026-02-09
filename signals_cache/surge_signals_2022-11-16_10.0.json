@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "APTUSDT",
+    "buy_surge_ratio": 10.426598658940335,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-11-16 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 4.6625,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CTSIUSDT",
+    "buy_surge_ratio": 10.569039953721946,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-11-16 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.107,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

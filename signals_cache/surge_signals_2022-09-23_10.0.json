@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "1000LUNCUSDT",
+    "buy_surge_ratio": 12.377893922047948,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-09-23 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2426,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OGNUSDT",
+    "buy_surge_ratio": 12.024258861999169,
+    "signal_time": "23:00:00",
+    "signal_date": "2022-09-23 23:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1596,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

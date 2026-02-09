@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 16.689392705204067,
+    "signal_time": "00:00:00",
+    "signal_date": "2022-01-15 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.09952,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 16.525115159518858,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-01-15 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.11075,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "QTUMUSDT",
+    "buy_surge_ratio": 102.77329404140058,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-01-15 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 8.17,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STORJUSDT",
+    "buy_surge_ratio": 13.276779880846906,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-01-15 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.696,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

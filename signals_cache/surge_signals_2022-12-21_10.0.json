@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "DYDXUSDT",
+    "buy_surge_ratio": 16.165206568578185,
+    "signal_time": "20:00:00",
+    "signal_date": "2022-12-21 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.189,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

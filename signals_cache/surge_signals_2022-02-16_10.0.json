@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "NEOUSDT",
+    "buy_surge_ratio": 10.035277957660558,
+    "signal_time": "03:00:00",
+    "signal_date": "2022-02-16 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 23.395,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

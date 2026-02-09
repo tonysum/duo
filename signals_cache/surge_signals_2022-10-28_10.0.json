@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "C98USDT",
+    "buy_surge_ratio": 10.769611695424558,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-10-28 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3278,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GTCUSDT",
+    "buy_surge_ratio": 35.1562300882725,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-10-28 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.874,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

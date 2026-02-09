@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ACEUSDT",
+    "buy_surge_ratio": 10.543023517616442,
+    "signal_time": "08:00:00",
+    "signal_date": "2024-07-30 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.0758,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DODOXUSDT",
+    "buy_surge_ratio": 10.260064297541946,
+    "signal_time": "06:00:00",
+    "signal_date": "2024-07-30 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.141848,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LQTYUSDT",
+    "buy_surge_ratio": 108.61508370468928,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-07-30 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.8412,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVGUSDT",
+    "buy_surge_ratio": 13.912086160595862,
+    "signal_time": "09:00:00",
+    "signal_date": "2024-07-30 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.004331,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

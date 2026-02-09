@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ETCUSDT",
+    "buy_surge_ratio": 10.506087743352762,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-05-05 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 28.047,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "1INCHUSDT",
+    "buy_surge_ratio": 11.668586483644471,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-05-05 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.3598,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GMTUSDT",
+    "buy_surge_ratio": 11.563309598287537,
+    "signal_time": "15:00:00",
+    "signal_date": "2022-05-05 15:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.7073,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOSTUSDT",
+    "buy_surge_ratio": 20.711850710262333,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-05-05 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.024912,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

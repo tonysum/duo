@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "AGLDUSDT",
+    "buy_surge_ratio": 83.2306456506625,
+    "signal_time": "06:00:00",
+    "signal_date": "2024-11-13 06:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.6633,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "STEEMUSDT",
+    "buy_surge_ratio": 13.250177916901132,
+    "signal_time": "02:00:00",
+    "signal_date": "2024-11-13 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.21799,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TNSRUSDT",
+    "buy_surge_ratio": 10.095772442201273,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-11-13 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5427,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVGUSDT",
+    "buy_surge_ratio": 13.502024239927326,
+    "signal_time": "16:00:00",
+    "signal_date": "2024-11-13 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0050524,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

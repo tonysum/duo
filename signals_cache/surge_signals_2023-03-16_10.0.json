@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ENSUSDT",
+    "buy_surge_ratio": 10.681060708988838,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-03-16 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 13.735,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BNBUSDT",
+    "buy_surge_ratio": 11.829959258082958,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-03-16 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 325.18,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GMXUSDT",
+    "buy_surge_ratio": 18.259856313612243,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-03-16 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 78.07,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

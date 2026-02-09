@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 19.06865296653557,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-09-07 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03895,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RLCUSDT",
+    "buy_surge_ratio": 13.208714168482269,
+    "signal_time": "18:00:00",
+    "signal_date": "2022-09-07 18:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.2291,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

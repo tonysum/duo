@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ARPAUSDT",
+    "buy_surge_ratio": 71.68776749663148,
+    "signal_time": "19:00:00",
+    "signal_date": "2023-03-15 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04099,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GMXUSDT",
+    "buy_surge_ratio": 10.743891150052836,
+    "signal_time": "22:00:00",
+    "signal_date": "2023-03-15 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 79.31,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRUUSDT",
+    "buy_surge_ratio": 14.932439064496325,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-03-15 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.11524,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "1INCHUSDT",
+    "buy_surge_ratio": 15.360298423879653,
+    "signal_time": "08:00:00",
+    "signal_date": "2023-03-19 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.5668,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 31.298621995195745,
+    "signal_time": "07:00:00",
+    "signal_date": "2023-03-19 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.93,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "QTUMUSDT",
+    "buy_surge_ratio": 19.12098114018379,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-03-19 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.308,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

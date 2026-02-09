@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "CHRUSDT",
+    "buy_surge_ratio": 10.944514551302547,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-03-23 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.4707,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "LRCUSDT",
+    "buy_surge_ratio": 10.99347840856129,
+    "signal_time": "07:00:00",
+    "signal_date": "2022-03-23 07:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.9444,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "RVNUSDT",
+    "buy_surge_ratio": 13.958497128208299,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-03-23 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06408,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

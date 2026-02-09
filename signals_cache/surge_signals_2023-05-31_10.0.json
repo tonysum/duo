@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ATAUSDT",
+    "buy_surge_ratio": 11.281248224008394,
+    "signal_time": "19:00:00",
+    "signal_date": "2023-05-31 19:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1193,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "COTIUSDT",
+    "buy_surge_ratio": 28.459791801273784,
+    "signal_time": "14:00:00",
+    "signal_date": "2023-05-31 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.07178,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRUUSDT",
+    "buy_surge_ratio": 20.735368668031004,
+    "signal_time": "21:00:00",
+    "signal_date": "2023-05-31 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.04313,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVSUSDT",
+    "buy_surge_ratio": 22.680859589129803,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-05-31 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 4.753,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

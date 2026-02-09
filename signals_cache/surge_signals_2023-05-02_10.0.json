@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "STXUSDT",
+    "buy_surge_ratio": 14.728617863962155,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-05-02 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.74,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USDCUSDT",
+    "buy_surge_ratio": 10.720308119056885,
+    "signal_time": "12:00:00",
+    "signal_date": "2023-05-02 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.99927,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

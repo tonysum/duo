@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "CRVUSDT",
+    "buy_surge_ratio": 13.044428977441733,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-07-01 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.811,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

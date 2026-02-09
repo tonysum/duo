@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ROSEUSDT",
+    "buy_surge_ratio": 12.917788135765873,
+    "signal_time": "10:00:00",
+    "signal_date": "2024-07-13 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08007,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "USDCUSDT",
+    "buy_surge_ratio": 13.169770094629115,
+    "signal_time": "13:00:00",
+    "signal_date": "2024-07-13 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.999434,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XVGUSDT",
+    "buy_surge_ratio": 10.297378503554727,
+    "signal_time": "00:00:00",
+    "signal_date": "2024-07-13 00:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.003811,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

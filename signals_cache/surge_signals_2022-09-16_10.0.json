@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "COTIUSDT",
+    "buy_surge_ratio": 67.85839007302299,
+    "signal_time": "13:00:00",
+    "signal_date": "2022-09-16 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.09926,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 31.145582261549738,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-09-16 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.1699,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

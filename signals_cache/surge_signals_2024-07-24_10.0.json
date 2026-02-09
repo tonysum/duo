@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "BIGTIMEUSDT",
+    "buy_surge_ratio": 13.356787352996921,
+    "signal_time": "17:00:00",
+    "signal_date": "2024-07-24 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1106,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "FLOWUSDT",
+    "buy_surge_ratio": 14.93751461121119,
+    "signal_time": "08:00:00",
+    "signal_date": "2024-07-24 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.639,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "GLMUSDT",
+    "buy_surge_ratio": 14.896044264826545,
+    "signal_time": "09:00:00",
+    "signal_date": "2024-07-24 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.3534,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

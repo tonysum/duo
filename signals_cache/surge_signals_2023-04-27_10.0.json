@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "API3USDT",
+    "buy_surge_ratio": 11.313450749140026,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-04-27 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.663,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CKBUSDT",
+    "buy_surge_ratio": 12.7989066672178,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-04-27 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.004059,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "EGLDUSDT",
+    "buy_surge_ratio": 19.349478627355303,
+    "signal_time": "01:00:00",
+    "signal_date": "2023-04-27 01:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 46.63,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

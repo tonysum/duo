@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "HBARUSDT",
+    "buy_surge_ratio": 13.891599408950391,
+    "signal_time": "12:00:00",
+    "signal_date": "2022-07-24 12:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.0727,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "YFIUSDT",
+    "buy_surge_ratio": 24.96496666174648,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-07-24 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 7080.0,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

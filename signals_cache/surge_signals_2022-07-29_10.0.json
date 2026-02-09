@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "CHZUSDT",
+    "buy_surge_ratio": 13.331338343938256,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-07-29 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.13295,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DUSKUSDT",
+    "buy_surge_ratio": 13.777230264061389,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-07-29 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.13973,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MASKUSDT",
+    "buy_surge_ratio": 10.65588303608181,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-07-29 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.681,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "PEOPLEUSDT",
+    "buy_surge_ratio": 15.333758750522973,
+    "signal_time": "04:00:00",
+    "signal_date": "2022-07-29 04:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03361,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

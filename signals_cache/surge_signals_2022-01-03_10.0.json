@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "PEOPLEUSDT",
+    "buy_surge_ratio": 12.82639896396545,
+    "signal_time": "03:00:00",
+    "signal_date": "2022-01-03 03:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1359,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "QTUMUSDT",
+    "buy_surge_ratio": 30.190622922843602,
+    "signal_time": "02:00:00",
+    "signal_date": "2022-01-03 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 10.034,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ZRXUSDT",
+    "buy_surge_ratio": 14.562753909522423,
+    "signal_time": "10:00:00",
+    "signal_date": "2022-01-03 10:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.9667,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

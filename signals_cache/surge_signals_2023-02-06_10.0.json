@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "ANKRUSDT",
+    "buy_surge_ratio": 26.951119263567104,
+    "signal_time": "17:00:00",
+    "signal_date": "2023-02-06 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.02984,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "ICXUSDT",
+    "buy_surge_ratio": 24.146194116634465,
+    "signal_time": "02:00:00",
+    "signal_date": "2023-02-06 02:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2532,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "buy_surge_ratio": 13.667211611531412,
+    "signal_time": "05:00:00",
+    "signal_date": "2023-02-06 05:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03205,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

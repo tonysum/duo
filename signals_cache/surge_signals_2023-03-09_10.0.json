@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ETHUSDT",
+    "buy_surge_ratio": 10.228379614697365,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-03-09 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1411.94,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "APEUSDT",
+    "buy_surge_ratio": 11.431818140977565,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-03-09 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 3.829,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "buy_surge_ratio": 10.052313676612034,
+    "signal_time": "20:00:00",
+    "signal_date": "2023-03-09 20:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.06427,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "TRXUSDT",
+    "buy_surge_ratio": 69.26632852346961,
+    "signal_time": "21:00:00",
+    "signal_date": "2023-03-09 21:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.05663,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

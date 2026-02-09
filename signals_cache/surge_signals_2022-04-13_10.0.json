@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "BCHUSDT",
+    "buy_surge_ratio": 12.925529143190596,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-04-13 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 319.87,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "CHZUSDT",
+    "buy_surge_ratio": 13.732569160796485,
+    "signal_time": "11:00:00",
+    "signal_date": "2022-04-13 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.23862,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KSMUSDT",
+    "buy_surge_ratio": 10.232716687872436,
+    "signal_time": "14:00:00",
+    "signal_date": "2022-04-13 14:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 159.16,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

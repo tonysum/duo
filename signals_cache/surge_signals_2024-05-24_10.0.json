@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "CTSIUSDT",
+    "buy_surge_ratio": 32.01964313073257,
+    "signal_time": "11:00:00",
+    "signal_date": "2024-05-24 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.2212,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "DASHUSDT",
+    "buy_surge_ratio": 32.71086008592989,
+    "signal_time": "11:00:00",
+    "signal_date": "2024-05-24 11:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 29.87,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KNCUSDT",
+    "buy_surge_ratio": 13.883053695677283,
+    "signal_time": "08:00:00",
+    "signal_date": "2024-05-24 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.6396,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "OGNUSDT",
+    "buy_surge_ratio": 74.54004201609263,
+    "signal_time": "09:00:00",
+    "signal_date": "2024-05-24 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.1598,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

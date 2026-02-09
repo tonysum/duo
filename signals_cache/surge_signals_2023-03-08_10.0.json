@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "INJUSDT",
+    "buy_surge_ratio": 11.199411947638287,
+    "signal_time": "16:00:00",
+    "signal_date": "2023-03-08 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 2.966,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "KAVAUSDT",
+    "buy_surge_ratio": 12.239032676812958,
+    "signal_time": "22:00:00",
+    "signal_date": "2023-03-08 22:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.8328,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "XLMUSDT",
+    "buy_surge_ratio": 10.159403988139752,
+    "signal_time": "13:00:00",
+    "signal_date": "2023-03-08 13:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.08319,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

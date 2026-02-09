@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "ETCUSDT",
+    "buy_surge_ratio": 15.692833735563518,
+    "signal_time": "17:00:00",
+    "signal_date": "2022-07-16 17:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 16.349,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "1000XECUSDT",
+    "buy_surge_ratio": 10.140921307949315,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-07-16 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 0.03971,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "BTCDOMUSDT",
+    "buy_surge_ratio": 17.458112795236886,
+    "signal_time": "16:00:00",
+    "signal_date": "2022-07-16 16:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1394.5,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  },
+  {
+    "symbol": "MTLUSDT",
+    "buy_surge_ratio": 34.86206093216827,
+    "signal_time": "08:00:00",
+    "signal_date": "2022-07-16 08:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.3198,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]

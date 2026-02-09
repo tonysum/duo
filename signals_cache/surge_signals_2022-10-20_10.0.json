@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "KAVAUSDT",
+    "buy_surge_ratio": 13.313100470845718,
+    "signal_time": "09:00:00",
+    "signal_date": "2022-10-20 09:00:00",
+    "earliest_entry_time": "",
+    "signal_price": 1.4067,
+    "target_drop_pct": "",
+    "target_price": "",
+    "timeout_time": "",
+    "status": "pending",
+    "entry_time": "",
+    "entry_price": "",
+    "note": ""
+  }
+]
