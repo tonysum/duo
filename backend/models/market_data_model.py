@@ -124,6 +124,7 @@ class FilterType(str, Enum):
     MAX_NUM_ALGO_ORDERS = "MAX_NUM_ALGO_ORDERS"
     MIN_NOTIONAL = "MIN_NOTIONAL"
     PERCENT_PRICE = "PERCENT_PRICE"
+    POSITION_RISK_CONTROL = "POSITION_RISK_CONTROL"
 
 
 # =============================================================================
@@ -134,7 +135,7 @@ class FilterType(str, Enum):
 class BinanceBaseModel(BaseModel):
     """Base model with common configuration."""
 
-    model_config = {"populate_by_name": True, "str_strip_whitespace": True}
+    model_config = {"populate_by_name": True, "str_strip_whitespace": True, "extra": "ignore"}
 
 
 # =============================================================================
@@ -219,12 +220,12 @@ class SymbolInfo(BinanceBaseModel):
     underlying_type: str = Field(alias="underlyingType")
     underlying_sub_type: list[str] = Field(default_factory=list, alias="underlyingSubType")
     settle_plan: int = Field(default=0, alias="settlePlan")
-    trigger_protect: Decimal = Field(alias="triggerProtect")
-    liquidation_fee: Decimal = Field(alias="liquidationFee")
-    market_take_bound: Decimal = Field(alias="marketTakeBound")
-    filters: list[SymbolFilter]
-    order_types: list[OrderType] = Field(alias="OrderType")
-    time_in_force: list[TimeInForce] = Field(alias="timeInForce")
+    trigger_protect: Decimal = Field(default=Decimal("0"), alias="triggerProtect")
+    liquidation_fee: Decimal = Field(default=Decimal("0"), alias="liquidationFee")
+    market_take_bound: Decimal = Field(default=Decimal("0"), alias="marketTakeBound")
+    filters: list[SymbolFilter] = Field(default_factory=list)
+    order_types: list[OrderType] = Field(default_factory=list, alias="OrderType")
+    time_in_force: list[TimeInForce] = Field(default_factory=list, alias="timeInForce")
 
 
 class ExchangeInfoResponse(BinanceBaseModel):
