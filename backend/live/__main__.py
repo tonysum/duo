@@ -6,6 +6,7 @@ Usage:
     python -m backend.live status           # Show current positions
     python -m backend.live trades           # Show recent trades
     python -m backend.live trades --limit 50
+    python -m backend.live signals          # Show signal history
 """
 
 import argparse
@@ -14,7 +15,7 @@ import logging
 import sys
 
 from backend.live.live_config import LiveTradingConfig
-from backend.live.paper_trader import PaperTrader, print_status, print_trades
+from backend.live.paper_trader import PaperTrader, print_signals, print_status, print_trades
 
 
 def main():
@@ -26,8 +27,8 @@ def main():
         "command",
         nargs="?",
         default="run",
-        choices=["run", "status", "trades"],
-        help="Command: run (default), status, trades",
+        choices=["run", "status", "trades", "signals"],
+        help="Command: run (default), status, trades, signals",
     )
     parser.add_argument("--verbose", "-v", action="store_true", default=True)
     parser.add_argument("--db", default="data/paper_trades.db", help="Paper trades DB path")
@@ -67,6 +68,8 @@ def main():
         print_status(config)
     elif args.command == "trades":
         print_trades(config, limit=args.limit)
+    elif args.command == "signals":
+        print_signals(config, limit=args.limit)
     elif args.command == "run":
         trader = PaperTrader(config=config, verbose=args.verbose)
         try:

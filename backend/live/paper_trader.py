@@ -122,24 +122,45 @@ class PaperTrader:
     # ------------------------------------------------------------------
 
     async def _process_signals(self):
-        """Consume signals from the queue and attempt entries."""
+        """Consume signals from the queue, hold in pending pool 60s, then enter at real-time price."""
         while self._running:
             try:
-                # Wait for signal with timeout to allow shutdown checks
+                # Wait for first signal with timeout to allow shutdown checks
                 try:
                     sig = await asyncio.wait_for(self.signal_queue.get(), timeout=5.0)
                 except asyncio.TimeoutError:
                     continue
 
-                self.console.print(
-                    f"\n[cyan]📡 Signal: {sig.symbol}[/cyan] "
-                    f"(surge: {sig.surge_ratio:.1f}x, price: {sig.price:.6f})"
-                )
+                # Collect all signals currently in the queue into a pending batch
+                pending = [sig]
+                while not self.signal_queue.empty():
+                    try:
+                        pending.append(self.signal_queue.get_nowait())
+                    except asyncio.QueueEmpty:
+                        break
 
-                # Wait 1 hour for confirmation (same as backtest's confirmation_time logic)
-                # In live mode, the scanner already checks the *completed* hourly kline,
-                # so the signal is already "confirmed". Execute immediately.
-                await self.executor.execute_entry(sig)
+                self.console.print(
+                    f"\n[cyan]📡 {len(pending)} signal(s) detected, "
+                    f"entering pending pool (60s delay)...[/cyan]"
+                )
+                for s in pending:
+                    self.console.print(
+                        f"  [dim]• {s.symbol} surge={s.surge_ratio:.1f}x "
+                        f"signal_price={s.price:.6f}[/dim]"
+                    )
+
+                # Wait 60 seconds before executing entries
+                await asyncio.sleep(60)
+
+                # Execute all pending signals at real-time prices
+                for s in pending:
+                    if not self._running:
+                        break
+                    self.console.print(
+                        f"\n[cyan]📡 Executing entry: {s.symbol}[/cyan] "
+                        f"(surge: {s.surge_ratio:.1f}x)"
+                    )
+                    await self.executor.execute_entry(s)
 
             except asyncio.CancelledError:
                 break
@@ -294,5 +315,50 @@ def print_trades(config: Optional[LiveTradingConfig] = None, limit: int = 20):
         )
     else:
         console.print("[dim]No trades yet.[/dim]")
+
+    store.close()
+
+
+def print_signals(config: Optional[LiveTradingConfig] = None, limit: int = 50):
+    """Print signal history."""
+    cfg = config or LiveTradingConfig()
+    console = Console()
+    store = PaperStore(cfg.paper_db_path)
+
+    events = store.get_signal_events(limit=limit)
+    if events:
+        table = Table(title=f"📡 Signal History (last {len(events)})")
+        table.add_column("Time", style="dim")
+        table.add_column("Symbol", style="cyan")
+        table.add_column("Surge", justify="right", style="red")
+        table.add_column("Price", justify="right")
+        table.add_column("Result")
+        table.add_column("Reason", style="dim")
+
+        accepted = 0
+        for e in events:
+            if e.accepted:
+                accepted += 1
+                result = "[green]✅ 入场[/green]"
+                reason = ""
+            else:
+                result = "[yellow]❌ 过滤[/yellow]"
+                reason = e.reject_reason or ""
+            table.add_row(
+                e.timestamp[:19],
+                e.symbol,
+                f"{e.surge_ratio:.1f}x",
+                e.price,
+                result,
+                reason,
+            )
+        console.print(table)
+        console.print(
+            f"\n  Total: {len(events)}  |  "
+            f"Accepted: {accepted}  |  "
+            f"Rejected: {len(events) - accepted}"
+        )
+    else:
+        console.print("[dim]No signals detected yet.[/dim]")
 
     store.close()

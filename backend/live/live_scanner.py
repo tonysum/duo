@@ -66,20 +66,36 @@ class LiveSurgeScanner:
     # ------------------------------------------------------------------
 
     async def run_forever(self):
-        """Main loop: scan every scan_interval_seconds."""
+        """Main loop: scan at each UTC hour boundary.
+
+        Always waits for the next hour boundary before scanning
+        (even on first startup). Adds 5s buffer for kline finalization.
+        """
         self.running = True
         logger.info(
-            "LiveSurgeScanner started (threshold=%.1fx, interval=%ds)",
+            "LiveSurgeScanner started (threshold=%.1fx)",
             self.config.surge_threshold,
-            self.config.scan_interval_seconds,
         )
         self.console.print(
             f"[bold cyan]🔍 Live Scanner started[/bold cyan] "
             f"(threshold={self.config.surge_threshold}x, "
-            f"interval={self.config.scan_interval_seconds}s)"
+            f"aligned to hourly boundaries)"
         )
 
         while self.running:
+            # Wait until next hour boundary (+5s buffer)
+            now = datetime.now(timezone.utc)
+            next_hour = (now + timedelta(hours=1)).replace(minute=0, second=5, microsecond=0)
+            wait_seconds = (next_hour - now).total_seconds()
+            self.console.print(
+                f"[dim]⏳ Next scan at {next_hour.strftime('%H:%M:%S')} UTC "
+                f"(in {wait_seconds:.0f}s)[/dim]"
+            )
+            await asyncio.sleep(wait_seconds)
+
+            if not self.running:
+                break
+
             try:
                 result = await self.scan_current_hour()
                 new_signals = 0
@@ -104,9 +120,6 @@ class LiveSurgeScanner:
             except Exception as e:
                 logger.error("Scan cycle error: %s", e, exc_info=True)
                 self.console.print(f"[red]❌ Scan error: {e}[/red]")
-
-            # Wait until next scan interval
-            await asyncio.sleep(self.config.scan_interval_seconds)
 
     async def stop(self):
         self.running = False
