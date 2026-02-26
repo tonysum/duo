@@ -15,7 +15,6 @@ from decimal import Decimal
 from typing import Optional
 from contextlib import contextmanager
 
-import polars as pl
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 
@@ -107,6 +106,10 @@ class PostgresDatabase:
                 user=self.config.user,
                 password=self.config.password,
             )
+            # Enable autocommit so each statement is its own transaction.
+            # This matches SQLite's default behavior and prevents
+            # "current transaction is aborted" cascade failures.
+            self._conn.autocommit = True
         except ImportError:
             raise ImportError("psycopg2 not installed. Run: pip install psycopg2-binary")
         return self
@@ -137,21 +140,16 @@ class PostgresDatabase:
         start: Optional[datetime] = None,
         end: Optional[datetime] = None,
         limit: Optional[int] = None,
-    ) -> pl.DataFrame:
+    ):
         """Retrieve OHLCV data as Polars DataFrame.
-        
-        Args:
-            symbol: Trading pair symbol (e.g., "BTCUSDT")
-            timeframe: Candle timeframe (e.g., "1h", "4h", "1d")
-            start: Start timestamp (inclusive)
-            end: End timestamp (inclusive)
-            limit: Maximum number of rows
-            
-        Returns:
-            Polars DataFrame with columns: timestamp, open, high, low, close, volume
+
+        Requires polars: pip install polars
         """
+        import polars as pl   # lazy import — only needed here
+
         # Build table name: K{timeframe}{symbol}
         table_name = PostgresConfig.get_table_name(symbol, timeframe)
+
         
         # Build query
         query = f"""

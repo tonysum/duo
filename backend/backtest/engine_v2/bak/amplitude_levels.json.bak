@@ -1,0 +1,214 @@
+{
+    "_comment": "Amplitude level definitions per coin group. Each entry is a list of levels ordered small→large.",
+    "_fields": "key, name, amplitude(%), confirm(%), target(%), leverage(x), stop_loss_pct(%), invest_ratio, daily_amp_threshold(%), hourly_amp_threshold(%), hourly_count_threshold",
+    "btc": [
+        {
+            "key": "micro",
+            "name": "微幅",
+            "amplitude": 5.4,
+            "confirm": 1.5,
+            "take_profit_pct": 3.5,
+            "leverage": 25,
+            "stop_loss_pct": 3,
+            "invest_ratio": 0.25,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": null
+        },
+        {
+            "key": "small",
+            "name": "小幅",
+            "amplitude": 6.9,
+            "confirm": 1.1,
+            "take_profit_pct": 3,
+            "leverage": 25,
+            "stop_loss_pct": 3,
+            "invest_ratio": 0.25,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": {
+                "count": 5,
+                "amp": 3.0
+            }
+        },
+        {
+            "key": "medium",
+            "name": "中幅",
+            "amplitude": 10.1,
+            "confirm": 0.9,
+            "take_profit_pct": 3,
+            "leverage": 25,
+            "stop_loss_pct": 3.0,
+            "invest_ratio": 0.25,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": 5.0,
+            "hourly_count_threshold": null
+        },
+        {
+            "key": "large",
+            "name": "大幅",
+            "amplitude": 17.0,
+            "confirm": 1.5,
+            "take_profit_pct": 3.0,
+            "leverage": 25,
+            "stop_loss_pct": 3.0,
+            "invest_ratio": 0.25,
+            "daily_amp_threshold": 12.0,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": null
+        },
+        {
+            "key": "huge",
+            "name": "巨幅",
+            "amplitude": 45.0,
+            "confirm": 17.0,
+            "take_profit_pct": 28.0,
+            "leverage": 5,
+            "stop_loss_pct": 17.0,
+            "invest_ratio": 0.2,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": null
+        }
+    ],
+    "eth": [
+        {
+            "key": "micro",
+            "name": "微幅",
+            "amplitude": 8.0,
+            "confirm": 0.8,
+            "take_profit_pct": 3.7,
+            "leverage": 18.0,
+            "stop_loss_pct": 3.3,
+            "invest_ratio": 0.25,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": null
+        },
+        {
+            "key": "small",
+            "name": "小幅",
+            "amplitude": 12.0,
+            "confirm": 1.5,
+            "take_profit_pct": 12.1,
+            "leverage": 12.0,
+            "stop_loss_pct": 4.2,
+            "invest_ratio": 0.2,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": {
+                "count": 3,
+                "amp": 3.0
+            }
+        },
+        {
+            "key": "medium",
+            "name": "中幅",
+            "amplitude": 18.0,
+            "confirm": 7.4,
+            "take_profit_pct": 1.6,
+            "leverage": 10.0,
+            "stop_loss_pct": 7.9,
+            "invest_ratio": 0.2,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": 6.0,
+            "hourly_count_threshold": null
+        },
+        {
+            "key": "large",
+            "name": "大幅",
+            "amplitude": 25.0,
+            "confirm": 8.2,
+            "take_profit_pct": 6.7,
+            "leverage": 8.0,
+            "stop_loss_pct": 10.1,
+            "invest_ratio": 0.2,
+            "daily_amp_threshold": 15.0,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": null
+        },
+        {
+            "key": "huge",
+            "name": "巨幅",
+            "amplitude": 45.0,
+            "confirm": 37.1,
+            "take_profit_pct": 35.2,
+            "leverage": 3.0,
+            "stop_loss_pct": 16.4,
+            "invest_ratio": 0.2,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": null
+        }
+    ],
+    "sol": [
+        {
+            "key": "micro",
+            "name": "微幅",
+            "amplitude": 8.0,
+            "confirm": 4.8,
+            "take_profit_pct": 6.3,
+            "leverage": 20.0,
+            "stop_loss_pct": 3.8,
+            "invest_ratio": 0.2,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": null
+        },
+        {
+            "key": "small",
+            "name": "小幅",
+            "amplitude": 12.0,
+            "confirm": 10.3,
+            "take_profit_pct": 20.3,
+            "leverage": 20.0,
+            "stop_loss_pct": 4.9,
+            "invest_ratio": 0.25,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": {
+                "count": 3,
+                "amp": 3.5
+            }
+        },
+        {
+            "key": "medium",
+            "name": "中幅",
+            "amplitude": 25.0,
+            "confirm": 5.7,
+            "take_profit_pct": 1.7,
+            "leverage": 20.0,
+            "stop_loss_pct": 2.6,
+            "invest_ratio": 0.2,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": 7.0,
+            "hourly_count_threshold": null
+        },
+        {
+            "key": "large",
+            "name": "大幅",
+            "amplitude": 35.0,
+            "confirm": 2.4,
+            "take_profit_pct": 3.6,
+            "leverage": 15.0,
+            "stop_loss_pct": 5.6,
+            "invest_ratio": 0.2,
+            "daily_amp_threshold": 20.0,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": null
+        },
+        {
+            "key": "huge",
+            "name": "巨幅",
+            "amplitude": 45.0,
+            "confirm": 3.6,
+            "take_profit_pct": 1.3,
+            "leverage": 15.0,
+            "stop_loss_pct": 5.1,
+            "invest_ratio": 0.2,
+            "daily_amp_threshold": null,
+            "hourly_amp_threshold": null,
+            "hourly_count_threshold": null
+        }
+    ]
+}

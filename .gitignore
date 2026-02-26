@@ -26,6 +26,7 @@ Thumbs.db
 
 # Data files (keep .gitkeep)
 data/*.duckdb
+data/paper_trades.db
 
 # Reports — CSV outputs (keep directory via .gitkeep)
 reports/*.csv

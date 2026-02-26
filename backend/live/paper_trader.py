@@ -53,7 +53,7 @@ class PaperTrader:
         self.signal_queue: asyncio.Queue = asyncio.Queue()
 
         # Components
-        self.store = PaperStore(self.config.paper_db_path)
+        self.store = PaperStore()
         self.executor = PaperOrderExecutor(
             config=self.config,
             store=self.store,
@@ -235,7 +235,7 @@ def print_status(config: Optional[LiveTradingConfig] = None):
     """Print current paper trading status."""
     cfg = config or LiveTradingConfig()
     console = Console()
-    store = PaperStore(cfg.paper_db_path)
+    store = PaperStore()
 
     # Capital
     capital = store.get_state("capital", str(cfg.initial_capital))
@@ -276,7 +276,7 @@ def print_trades(config: Optional[LiveTradingConfig] = None, limit: int = 20):
     """Print recent paper trades."""
     cfg = config or LiveTradingConfig()
     console = Console()
-    store = PaperStore(cfg.paper_db_path)
+    store = PaperStore()
 
     trades = store.get_trades(limit=limit)
     if trades:
@@ -323,7 +323,7 @@ def print_signals(config: Optional[LiveTradingConfig] = None, limit: int = 50):
     """Print signal history."""
     cfg = config or LiveTradingConfig()
     console = Console()
-    store = PaperStore(cfg.paper_db_path)
+    store = PaperStore()
 
     events = store.get_signal_events(limit=limit)
     if events:

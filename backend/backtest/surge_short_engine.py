@@ -11,12 +11,14 @@ import logging
 import time
 import uuid
 from dataclasses import dataclass, field
+from enum import Enum
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 from pathlib import Path
 from typing import Optional
 
-import polars as pl
+# Note: polars removed — not used in this file (only psycopg2/raw SQL)
+
 from rich.console import Console
 
 # Configure logging
@@ -43,15 +45,23 @@ from backend.core.models import (
 from backend.core.time_utils import format_date, from_timestamp_ms
 from backend.data.postgres import PostgresConfig, get_postgres_db
 from backend.scanners.surge import SurgeScanner, SurgeSignal as ScannerSignal
-from backend.strategies.surge_short_v2 import (
-	SurgeShortV2Strategy,
-	SurgeSignalV2,
-	SurgePositionV2,
-	CoinStrength,
-	PositionStatus,
-)
+
+class CoinStrength(str, Enum):
+	"""Coin strength classification for dynamic take-profit."""
+	STRONG = "strong"
+	MEDIUM = "medium"
+	WEAK = "weak"
+
+
+class PositionStatus(str, Enum):
+	"""Position lifecycle status."""
+	NORMAL = "normal"
+	OBSERVING = "observing"
+	VIRTUAL_TRACKING = "virtual_tracking"
+
 from backend.backtest.risk_filters import RiskFilters, RiskFilterConfig
 from backend.backtest.report import BacktestReporter, BacktestReportData, TradeDetail
+from backend.strategies.signal_strategy import SignalStrategy, EngineContext, EntryDecision, ExitDecision
 
 
 # ======================================================================
@@ -89,10 +99,10 @@ class SurgeShortEngineConfig:
 
 	# Capital & sizing
 	initial_capital: Decimal = Decimal("10000")
-	leverage: int = 4
-	position_size_pct: Decimal = Decimal("0.05")
-	max_positions: int = 20
-	max_entries_per_day: int = 10
+	leverage: int = 3
+	position_size_pct: Decimal = Decimal("0.1")
+	max_positions: int = 10
+	max_entries_per_day: int = 6
 	max_position_value_ratio: float = 0.20
 	min_capital_ratio: float = 0.10
 	commission_rate: Decimal = Decimal("0.0004")
@@ -114,7 +124,7 @@ class SurgeShortEngineConfig:
 
 	# Signal scanner
 	surge_threshold: float = 10.0
-	surge_max_multiple: float = 300.0
+	surge_max_multiple: float = 14008.0
 
 	# V2: early-stop
 	enable_2h_early_stop: bool = False
@@ -142,6 +152,9 @@ class SurgeShortEngineConfig:
 
 	# Cache
 	use_signal_cache: bool = True
+
+	# Logging
+	log_dir: Optional[str] = None  # If set, enables log file generation
 
 
 @dataclass
@@ -194,6 +207,8 @@ class PositionStateV2:
 
 	# Dynamic TP
 	strength: CoinStrength = CoinStrength.STRONG
+	strength_2h: str = "strong"   # 2h evaluation result for CSV
+	strength_12h: str = "strong"  # 12h evaluation result for CSV
 	evaluated_2h: bool = False
 	evaluated_12h: bool = False
 
@@ -214,18 +229,21 @@ class PositionStateV2:
 	is_virtual_tracking: bool = False
 	virtual_entry_price: Optional[Decimal] = None
 
+	# Consecutive surge (signal + entry hour both >= threshold)
+	is_consecutive_surge: bool = False
+
 	# Risk data (for reporting)
 	intraday_buy_ratio: float = 0.0
 	intraday_sell_ratio: float = 0.0
 	buy_acceleration: float = 0.0
 	entry_premium: Optional[float] = None
 
+	"""Stop-loss price for a SHORT position (price goes UP)."""
 	def stop_loss_price(self, sl_pct: float) -> Decimal:
-		"""Stop-loss price for a SHORT position (price goes UP)."""
 		return self.entry_price * (1 + Decimal(str(sl_pct)) / 100)
 
+	"""Take-profit price for a SHORT position (price goes DOWN)."""
 	def take_profit_price(self) -> Decimal:
-		"""Take-profit price for a SHORT position (price goes DOWN)."""
 		return self.entry_price * (1 - Decimal(str(self.tp_pct)) / 100)
 
 
@@ -273,6 +291,8 @@ class TradeRecordV2:
 	intraday_sell_ratio: float = 0.0
 	buy_acceleration: float = 0.0
 	entry_premium: Optional[float] = None
+	strength_2h: str = "strong"
+	strength_12h: str = "strong"
 
 
 # ======================================================================
@@ -286,11 +306,16 @@ class SurgeShortEngine:
 		self,
 		config: SurgeShortEngineConfig,
 		verbose: bool = True,
+		strategy: Optional[SignalStrategy] = None,
 	):
+		print(f"🔍 DEBUG: SurgeShortEngine.__init__ called")
+		print(f"🔍 DEBUG: config.log_dir = {config.log_dir}")
+		
 		self.config = config
 		self.mode = config.mode
 		self.verbose = verbose
 		self.console = Console()
+		self.strategy = strategy
 
 		# Database
 		self._db = get_postgres_db()
@@ -321,15 +346,47 @@ class SurgeShortEngine:
 		self._signal_pool: list[ScannerSignal] = []
 		self._last_run_duration: float = 0.0
 
+		# Signal tracking for CSV report generation
+		self._signal_records: list[dict] = []
+		self._log_file_path: Optional[str] = None
+
+		# Build engine context for strategy delegation
+		self._engine_context: Optional[EngineContext] = None
+
+		# Set up logging if log_dir is provided
+		print(f"🔍 DEBUG: About to check if config.log_dir exists...")
+		if config.log_dir:
+			print(f"🔍 DEBUG: Calling _setup_logging with log_dir={config.log_dir}")
+			self._setup_logging(config.log_dir)
+			print(f"🔍 DEBUG: _setup_logging completed, log_file_path={self._log_file_path}")
+		else:
+			print(f"🔍 DEBUG: config.log_dir is None/empty, skipping logging setup")
+
 	# ------------------------------------------------------------------
 	# Public API
 	# ------------------------------------------------------------------
+
+	def _get_engine_context(self) -> EngineContext:
+		"""Build (or return cached) engine context for strategy delegation."""
+		if self._engine_context is None:
+			self._engine_context = EngineContext(
+				get_price_1h=self._get_price,
+				get_price_5m=self._get_price_5m,
+				get_5m_candles=self._get_5m_candles,
+				calc_5m_drop_ratio=self._calc_5m_drop_ratio,
+				risk_filters=self.risk_filters,
+				config=self.config,
+			)
+		return self._engine_context
 
 	def run(self) -> SignalEngineMetrics:
 		"""Run the unified backtest."""
 		self._start_perf_time = time.perf_counter()
 		start = self.config.start_date or datetime(2025, 11, 1, tzinfo=timezone.utc)
 		end = self.config.end_date or datetime(2026, 1, 20, tzinfo=timezone.utc)
+		
+		# 🆕 保存结束日期,用于最后一天不建仓的检查
+		self._end_date = end
 
 		if self.verbose:
 			self.console.print(f"\n[bold cyan]Surge Short Engine ({self.mode.upper()}) Backtest[/bold cyan]")
@@ -364,6 +421,11 @@ class SurgeShortEngine:
 		# Close remaining
 		self._close_all_positions(end, "backtest_end")
 		self._last_run_duration = time.perf_counter() - self._start_perf_time
+
+		# Generate signal report if tracking is enabled
+		if self._signal_records:
+			self.generate_signal_report()
+
 		return self._calculate_metrics()
 
 	# ------------------------------------------------------------------
@@ -375,6 +437,11 @@ class SurgeShortEngine:
 			self._current_date = day
 			self._entries_today = 0
 			self._daily_capital.append((day.strftime("%Y-%m-%d"), self._capital))
+			
+			# 🆕 每天清空信号池,避免跨天累积
+			# 这样允许同一交易对在不同天出现新信号
+			self._signal_pool.clear()
+			logger.info(f"📅 新的一天 {day.strftime('%Y-%m-%d')}, 信号池已清空")
 
 		# Capital protection
 		if self._capital < self.config.initial_capital * Decimal(str(self.config.min_capital_ratio)):
@@ -396,35 +463,80 @@ class SurgeShortEngine:
 			if self.config.use_signal_cache:
 				self._save_signals_to_cache(date_str, signals)
 
-		# Add new signals to pool
-		self._signal_pool.extend(signals)
+
+		# Add new signals to pool (dedup: skip symbols already in pool)
+		# 注意: 不在这里过滤持仓,因为持仓可能在当天晚些时候平仓
+		# 持仓过滤在 _record_signal 中进行,那时时间点是准确的
+		existing_symbols = {s.symbol for s in self._signal_pool}
+		for sig in signals:
+			if sig.symbol not in existing_symbols:
+				self._signal_pool.append(sig)
+				existing_symbols.add(sig.symbol)
 
 		progress.update(
 			task,
 			description=f"Day {date_str}: {len(signals)} signals, {len(self._positions)} pos",
 		)
 
+		# Phase 1: Hourly position monitoring + collect all confirmed signals
+		all_confirmed: list[tuple] = []  # (signal, confirmation_time)
 		for hour in range(24):
 			current_time = day.replace(hour=hour, minute=0, second=0, microsecond=0, tzinfo=timezone.utc)
 
-			# 1. Check existing positions
+			# 1. Check existing positions (must remain hourly for correct exit timing)
 			self._check_positions(current_time)
 
-			# 2. Try entries for signals confirmed at current_time (signal_date + 1h)
-			# Only process signals that were detected 1 hour ago (confirmation time)
+			# 2. Collect signals confirmed at this hour (don't process yet)
 			remaining_signals = []
 			for sig in self._signal_pool:
 				confirmation_time = sig.signal_date + timedelta(hours=1)
 				if confirmation_time == current_time:
-					self._try_entry(sig, current_time)
+					all_confirmed.append((sig, current_time))
+					# Record signal when it's confirmed
+					self._record_signal(sig, current_time)
+					# 🆕 信号确认后从池中移除,避免重复处理
+					# (不添加到 remaining_signals)
 				elif confirmation_time > current_time:
 					remaining_signals.append(sig)
-				# Already passed confirmation time without entry
+				# Already passed confirmation time without entry → dropped
 			self._signal_pool = remaining_signals
 
-			# 3. Equity snapshot
-			equity = self._calculate_equity(current_time)
-			self._equity_curve.append((current_time, equity))
+		# Phase 2: Batch-process all confirmed signals sorted by surge_ratio
+		# (matches hm1l.py: collect entire day's signals, sort, then pick top-N)
+		all_confirmed.sort(key=lambda x: x[0].surge_ratio, reverse=True)
+		positions_before = set(self._positions.keys())
+		# Same-hour dedup: hm1l.py only allows 1 entry per hour (seen_hours)
+		seen_hours: set[datetime] = set()
+		for sig, conf_time in all_confirmed:
+			entry_hour = conf_time.replace(minute=0, second=0, microsecond=0)
+			if entry_hour in seen_hours:
+				continue
+			prev_count = len(self._positions)
+			self._try_entry(sig, conf_time)
+			if len(self._positions) > prev_count:
+				seen_hours.add(entry_hour)
+		new_positions = set(self._positions.keys()) - positions_before
+
+		# Phase 2.5: Same-day exit check for newly entered positions
+		# (matches hm1l.py line 3182: check_exit_conditions right after execute_trade)
+		# Without this, positions entered today won't be checked for TP/SL until
+		# tomorrow's Phase 1, causing capital and slot differences vs hm1l.py.
+		if new_positions:
+			earliest_hour = min(
+				self._positions[sym].entry_time.hour
+				for sym in new_positions
+				if sym in self._positions
+			)
+			for hour in range(earliest_hour + 1, 24):
+				check_time = day.replace(
+					hour=hour, minute=0, second=0, microsecond=0, tzinfo=timezone.utc
+				)
+				self._check_positions(check_time)
+
+		# Phase 3: End-of-day equity snapshot
+		eod_time = day.replace(hour=23, minute=0, second=0, microsecond=0, tzinfo=timezone.utc)
+		equity = self._calculate_equity(eod_time)
+		self._equity_curve.append((eod_time, equity))
 
 	# ------------------------------------------------------------------
 	# Entry Logic (parameterized)
@@ -432,6 +544,15 @@ class SurgeShortEngine:
 
 	def _try_entry(self, signal: ScannerSignal, current_time: datetime) -> None:
 		symbol = signal.symbol
+		
+		# 🆕 最后一天不建仓 (只平仓)
+		if self._end_date and current_time.date() >= self._end_date.date():
+			logger.debug(f"⏭️  跳过建仓: {symbol} (最后一天不建仓)")
+			self._update_signal_record(
+				symbol, signal.signal_date, "filtered_last_day",
+				note="最后一天不建仓"
+			)
+			return
 
 		if symbol in self._positions:
 			return
@@ -456,76 +577,129 @@ class SurgeShortEngine:
 		if entry_price is None:
 			entry_price = signal_price
 
-		# Entry gain filter (quick check before heavier DB filters)
+		# Entry gain for logging
 		if signal_price > 0:
 			entry_gain_pct = float((entry_price - signal_price) / signal_price * 100)
 		else:
 			entry_gain_pct = 0.0
 
-		# Parameterized risk filters
-		if self.mode == "v2" and self.risk_filters:
-			result = self.risk_filters.check_all(
-				symbol=symbol,
-				entry_datetime=current_time,
-				entry_price=entry_price,
-				signal_price=signal_price,
+		# --- Strategy delegation: entry decision ---
+		if self.strategy:
+			ctx = self._get_engine_context()
+			decision = self.strategy.should_enter(
+				signal, entry_price, entry_time, signal_price, ctx
 			)
-			if not result.should_trade:
+			if not decision.accept:
 				self._filtered_signals.append({
 					"symbol": symbol,
 					"time": current_time,
-					"reason": result.reason,
-					"metrics": result.metrics,
+					"reason": decision.reason,
+					"metrics": decision.metrics,
 				})
+				# Update signal record as filtered
+				self._update_signal_record(
+					symbol, signal.signal_date, f"filtered_{decision.reason}",
+					note=decision.reason
+				)
 				return
+		else:
+			# Legacy inline logic (backward compat)
+			if self.mode == "v2" and self.risk_filters:
+				result = self.risk_filters.check_all(
+					symbol=symbol,
+					entry_datetime=current_time,
+					entry_price=entry_price,
+					signal_price=signal_price,
+				)
+				if not result.should_trade:
+					self._filtered_signals.append({
+						"symbol": symbol,
+						"time": current_time,
+						"reason": result.reason,
+						"metrics": result.metrics,
+					})
+					# Update signal record as filtered
+					self._update_signal_record(
+						symbol, signal.signal_date, f"filtered_{result.reason}",
+						note=result.reason
+					)
+					return
 
-		# Position sizing
+		# Position sizing (always engine-side)
 		margin = self._capital * self.config.position_size_pct
 		max_value = self._capital * Decimal(str(self.config.max_position_value_ratio))
 		if margin > max_value:
 			margin = max_value
 		if margin > self._capital:
 			return
+		# Capital buffer: hm1l.py reserves 5% buffer
+		if margin > self._capital * Decimal("0.95"):
+			return
 
 		size = margin * self.config.leverage / entry_price
 		self._capital -= margin
 
-		# Parameterized position state
-		if self.mode == "v2":
-			position = PositionStateV2(
-				symbol=symbol,
-				side=PositionSide.SHORT,
-				entry_price=entry_price,
-				entry_time=entry_time,
-				size=size,
-				margin=margin,
-				leverage=self.config.leverage,
-				signal=signal,
-				signal_price=signal_price,
-				signal_time=signal.signal_date,
-				tp_pct=self.config.strong_tp_pct,
-				max_price=entry_price,
-				min_price=entry_price,
+		# --- Strategy delegation: position creation ---
+		if self.strategy:
+			position = self.strategy.create_position(
+				signal, entry_price, entry_time, signal_price,
+				size, margin, self.config.leverage,
 			)
+			# Apply engine config for initial TP (strategy may not know config)
+			if self.mode == "v2":
+				position.tp_pct = self.config.strong_tp_pct
+			else:
+				position.tp_pct = Decimal(str(self.config.strong_tp_pct / 100))
 		else:
-			position = PositionState(
-				symbol=symbol,
-				side=PositionSide.SHORT,
-				entry_price=entry_price,
-				entry_time=entry_time,
-				size=size,
-				margin=margin,
-				leverage=self.config.leverage,
-				signal=signal,
-				signal_price=signal_price,
-				signal_time=signal.signal_date,
-				tp_pct=Decimal(str(self.config.strong_tp_pct / 100)),
-				max_price=entry_price,
-				min_price=entry_price,
+			# Legacy inline position creation
+			if self.mode == "v2":
+				position = PositionStateV2(
+					symbol=symbol,
+					side=PositionSide.SHORT,
+					entry_price=entry_price,
+					entry_time=entry_time,
+					size=size,
+					margin=margin,
+					leverage=self.config.leverage,
+					signal=signal,
+					signal_price=signal_price,
+					signal_time=signal.signal_date,
+					tp_pct=self.config.strong_tp_pct,
+					max_price=entry_price,
+					min_price=entry_price,
+				)
+			else:
+				position = PositionState(
+					symbol=symbol,
+					side=PositionSide.SHORT,
+					entry_price=entry_price,
+					entry_time=entry_time,
+					size=size,
+					margin=margin,
+					leverage=self.config.leverage,
+					signal=signal,
+					signal_price=signal_price,
+					signal_time=signal.signal_date,
+					tp_pct=Decimal(str(self.config.strong_tp_pct / 100)),
+					max_price=entry_price,
+					min_price=entry_price,
+				)
+
+		# Check consecutive surge (both signal and entry hour >= surge threshold)
+		if self.mode == "v2" and hasattr(position, 'is_consecutive_surge'):
+			position.is_consecutive_surge = self._check_consecutive_surge_at_entry(
+				position.symbol, position.signal_time, position.entry_time
 			)
 
 		self._positions[symbol] = position
 		self._entries_today += 1
+
+		# Update signal record as entered
+		self._update_signal_record(
+			symbol, signal.signal_date, "entered",
+			entry_time=entry_time.strftime("%Y-%m-%d %H:%M:%S"),
+			entry_price=f"{float(entry_price):.6f}"
+		)
 
 		if self.verbose:
 			self.console.print(
@@ -537,7 +711,8 @@ class SurgeShortEngine:
 
 	def _find_entry_execution(self, symbol: str, start_time: datetime, target_price: Decimal) -> tuple[Optional[datetime], Optional[Decimal]]:
 		"""
-		Search for a touch of target_price in the 5m data of the hour starting at start_time.
+		Find entry execution in the 5m data of the hour starting at start_time.
+		Returns the close price of the first 5m candle (matching hm1l.py behavior).
 		"""
 		try:
 			table = f"K5m{symbol.upper()}"
@@ -546,23 +721,17 @@ class SurgeShortEngine:
 
 			with self._db.conn.cursor() as cur:
 				cur.execute(
-					f'SELECT open_time, high, low, open FROM "{table}" '
-					f"WHERE open_time >= %s AND open_time < %s ORDER BY open_time",
+					f'SELECT open_time, close FROM "{table}" '
+					f"WHERE open_time >= %s AND open_time < %s ORDER BY open_time LIMIT 1",
 					[start_ts, end_ts],
 				)
-				rows = cur.fetchall()
+				row = cur.fetchone()
 
-			if not rows:
+			if not row:
 				return None, None
 
-			for ts, high, low, op in rows:
-				high_dec, low_dec, op_dec = Decimal(str(high)), Decimal(str(low)), Decimal(str(op))
-				if high_dec >= target_price:
-					# Entry at target_price or open (if open is already above target)
-					exec_price = max(target_price, op_dec)
-					return from_timestamp_ms(ts), exec_price
-
-			return None, None
+			ts, close = row
+			return from_timestamp_ms(ts), Decimal(str(close))
 		except Exception:
 			return None, None
 
@@ -573,6 +742,191 @@ class SurgeShortEngine:
 		if not self._positions:
 			return
 
+		if self.strategy:
+			return self._check_positions_strategy(current_time)
+
+		# Legacy inline logic (backward compat)
+		return self._check_positions_legacy(current_time)
+
+	def _check_positions_strategy(self, current_time: datetime) -> None:
+		"""Position check delegated to strategy.
+
+		Matches hm1l.py's exit check granularity:
+		  - Entry hour: use 5m candles (skip entry candle) for TP/SL
+		  - All other hours: use 1h candle high/low for TP/SL
+		  - Simultaneous TP+SL on 1h: drill down to 5m to resolve
+		"""
+		to_close: list[tuple[str, Decimal, datetime, str]] = []
+		start_of_hour = current_time - timedelta(hours=1)
+		ctx = self._get_engine_context()
+
+		for symbol, pos in list(self._positions.items()):
+			hold_hours = (current_time - pos.entry_time).total_seconds() / 3600
+
+			# Skip positions not yet entered at this time
+			if hold_hours <= 0:
+				continue
+
+			# Update dynamic TP at this hour's timestamp
+			if self.strategy:
+				self.strategy.update_position(pos, current_time, hold_hours, ctx)
+
+			# Determine if this is the entry hour
+			entry_hour_start = pos.entry_time.replace(minute=0, second=0, microsecond=0)
+			is_entry_hour = (entry_hour_start == start_of_hour)
+
+			if is_entry_hour:
+				# --- Entry hour: use 5m candles (matching hm1l.py lines 3603-3692) ---
+				scan_start = pos.entry_time
+				scan_end = current_time
+				if scan_start >= scan_end:
+					continue
+
+				candles = self._get_5m_candles(symbol, scan_start, scan_end)
+				exit_found = False
+
+				# Skip the first candle (entry candle itself, matching hm1l.py line 3627)
+				candles_after_entry = candles[1:] if len(candles) > 0 else []
+
+				for candle in candles_after_entry:
+					ts_ms, c_open, c_high, c_low, c_close = candle
+					ts_dt = from_timestamp_ms(ts_ms)
+					c_open, c_high, c_low, c_close = [Decimal(str(x)) for x in [c_open, c_high, c_low, c_close]]
+
+					if c_high > pos.max_price:
+						pos.max_price = c_high
+					if c_low < pos.min_price:
+						pos.min_price = c_low
+
+					# Take profit first (price DOWN for SHORT) — matching hm1l.py line 3653
+					tp_price = pos.take_profit_price()
+					if c_low <= tp_price:
+						exec_price = min(tp_price, c_open)
+						to_close.append((symbol, exec_price, ts_dt, "take_profit"))
+						exit_found = True
+						break
+
+					# Then stop loss (price UP for SHORT) — matching hm1l.py line 3681
+					sl_price = pos.stop_loss_price(self.config.stop_loss_pct)
+					if c_high >= sl_price:
+						exec_price = max(sl_price, c_open)
+						to_close.append((symbol, exec_price, ts_dt, "stop_loss"))
+						exit_found = True
+						break
+
+				if exit_found:
+					continue
+
+			else:
+				# --- Non-entry hour: use 1h candle high/low (matching hm1l.py lines 3818-3893) ---
+				hourly_ohlc = self._get_hourly_ohlc(symbol, current_time)
+				if hourly_ohlc is not None:
+					h_open, h_high, h_low, h_close = hourly_ohlc
+
+					# Update price tracking from 1h candle
+					if h_high > pos.max_price:
+						pos.max_price = h_high
+					if h_low < pos.min_price:
+						pos.min_price = h_low
+
+					sl_price = pos.stop_loss_price(self.config.stop_loss_pct)
+					tp_price = pos.take_profit_price()
+
+					stop_loss_triggered = h_high >= sl_price
+					take_profit_triggered = h_low <= tp_price
+
+					if stop_loss_triggered and take_profit_triggered:
+						# Both triggered: drill down to 5m to resolve (hm1l.py lines 3827-3893)
+						candles = self._get_5m_candles(symbol, start_of_hour, current_time)
+						resolved = False
+						for candle in candles:
+							ts_ms, c_open, c_high, c_low, c_close = candle
+							ts_dt = from_timestamp_ms(ts_ms)
+							c_high = Decimal(str(c_high))
+							c_low = Decimal(str(c_low))
+
+							# TP first (hm1l.py checks TP before SL in 5m drill-down)
+							if c_low <= tp_price:
+								to_close.append((symbol, tp_price, current_time, "take_profit"))
+								resolved = True
+								break
+							if c_high >= sl_price:
+								to_close.append((symbol, sl_price, current_time, "stop_loss"))
+								resolved = True
+								break
+
+						if not resolved:
+							# Fallback: TP priority (hm1l.py default)
+							to_close.append((symbol, tp_price, current_time, "take_profit"))
+						continue
+
+					if take_profit_triggered:
+						to_close.append((symbol, tp_price, current_time, "take_profit"))
+						continue
+
+					if stop_loss_triggered:
+						to_close.append((symbol, sl_price, current_time, "stop_loss"))
+						continue
+
+			# Hourly checks (max hold, 12h early stop, 24h weak exit, etc.)
+			final_price_5m = self._get_price_5m(symbol, current_time)
+			final_price_1h = self._get_price(symbol, current_time)
+			current_price = final_price_5m or final_price_1h or pos.entry_price
+
+			# Check V2 special states
+			if self.mode == "v2" and hasattr(pos, "status") and pos.status in (PositionStatus.OBSERVING, PositionStatus.VIRTUAL_TRACKING):
+				# Handle observing: check via 5m candles
+				obs_to_close: list[tuple[str, Decimal, str]] = []
+				self._handle_observing(pos, current_price, current_time, hold_hours, obs_to_close)
+				if obs_to_close:
+					sym, pr, re = obs_to_close[0]
+					to_close.append((sym, pr, current_time, re))
+				continue
+
+			hourly_exit = self.strategy.check_hourly_exit(
+				pos, current_price, current_time, hold_hours, ctx
+			)
+			if hourly_exit:
+				if hourly_exit.reason == "_transition_observing":
+					if not pos.capital_already_returned:
+						self._capital += pos.margin
+						pos.capital_already_returned = True
+					if self.verbose:
+						return_24h = (current_price - pos.entry_price) / pos.entry_price
+						self.console.print(
+							f"  [yellow]OBSERVE[/yellow] {symbol} "
+							f"24h return {float(return_24h)*100:.2f}%"
+						)
+					continue
+				to_close.append((symbol, hourly_exit.price, hourly_exit.time, hourly_exit.reason))
+				continue
+
+		# Execute closes
+		for symbol, exit_price, exit_time, reason in to_close:
+			if symbol in self._positions:
+				self._close_position(symbol, exit_price, exit_time, reason)
+
+	def _get_hourly_ohlc(self, symbol: str, dt: datetime) -> Optional[tuple[Decimal, Decimal, Decimal, Decimal]]:
+		"""Get 1h candle OHLC for the hour ending at dt."""
+		try:
+			table = f"K1h{symbol.upper()}"
+			hour_start = dt - timedelta(hours=1)
+			ts = int(hour_start.timestamp() * 1000)
+			with self._db.conn.cursor() as cur:
+				cur.execute(
+					f'SELECT open, high, low, close FROM "{table}" '
+					f"WHERE open_time = %s",
+					[ts],
+				)
+				row = cur.fetchone()
+				if row:
+					return tuple(Decimal(str(x)) for x in row)
+				return None
+		except Exception:
+			return None
+
+	def _check_positions_legacy(self, current_time: datetime) -> None:
+		"""Original inline position check logic (backward compat)."""
 		to_close: list[tuple[str, Decimal, datetime, str]] = []
 		start_of_hour = current_time - timedelta(hours=1)
 
@@ -884,6 +1238,74 @@ class SurgeShortEngine:
 		except Exception:
 			return None
 
+	def _check_consecutive_surge_at_entry(
+		self, symbol: str, signal_time: datetime, entry_time: datetime
+	) -> bool:
+		"""Check if both signal hour and entry hour had >= threshold × sell volume surge.
+
+		Mirrors hm1l.py _check_consecutive_surge_at_entry:
+		  1. Get yesterday's daily sell volume → avg hourly sell volume
+		  2. Get signal hour and entry hour sell volumes
+		  3. Both must be >= surge_threshold × yesterday avg
+		"""
+		try:
+			threshold = self.config.surge_threshold  # default 10.0
+
+			# Yesterday date
+			signal_date = signal_time.replace(hour=0, minute=0, second=0, microsecond=0)
+			yesterday = signal_date - timedelta(days=1)
+			yesterday_start_ms = int(yesterday.timestamp() * 1000)
+			yesterday_end_ms = int(signal_date.timestamp() * 1000)
+
+			with self._db.conn.cursor() as cur:
+				# Step 1: yesterday daily sell volume
+				daily_table = f"K1d{symbol.upper()}"
+				cur.execute(
+					f'SELECT volume, active_buy_volume FROM "{daily_table}" '
+					f"WHERE open_time >= %s AND open_time < %s",
+					[yesterday_start_ms, yesterday_end_ms],
+				)
+				row = cur.fetchone()
+				if not row or not row[0] or not row[1]:
+					return False
+
+				yesterday_sell_vol = float(row[0]) - float(row[1])
+				avg_hourly_sell = yesterday_sell_vol / 24.0
+				if avg_hourly_sell <= 0:
+					return False
+
+				# Step 2: signal hour and entry hour sell volumes
+				hourly_table = f"K1h{symbol.upper()}"
+				signal_hour_ts = int(
+					signal_time.replace(minute=0, second=0, microsecond=0).timestamp()
+					* 1000
+				)
+				entry_hour_ts = int(
+					entry_time.replace(minute=0, second=0, microsecond=0).timestamp()
+					* 1000
+				)
+
+				cur.execute(
+					f'SELECT open_time, volume, active_buy_volume FROM "{hourly_table}" '
+					f"WHERE open_time >= %s AND open_time <= %s ORDER BY open_time",
+					[signal_hour_ts, entry_hour_ts],
+				)
+				hours_data = cur.fetchall()
+				if len(hours_data) < 2:
+					return False
+
+				# Check last two hours (signal + entry)
+				ratios = []
+				for _, vol, buy_vol in hours_data:
+					if not vol or not buy_vol:
+						return False
+					sell_vol = float(vol) - float(buy_vol)
+					ratios.append(sell_vol / avg_hourly_sell)
+
+				return len(ratios) >= 2 and all(r >= threshold for r in ratios[-2:])
+		except Exception:
+			return False
+
 	# ------------------------------------------------------------------
 	# Position Close
 	# ------------------------------------------------------------------
@@ -938,6 +1360,8 @@ class SurgeShortEngine:
 				intraday_sell_ratio=getattr(pos, "intraday_sell_ratio", 0.0),
 				buy_acceleration=getattr(pos, "buy_acceleration", 0.0),
 				entry_premium=getattr(pos, "entry_premium", None),
+				strength_2h=getattr(pos, "strength_2h", "strong"),
+				strength_12h=getattr(pos, "strength_12h", "strong"),
 			)
 		else:
 			trade = TradeRecord(
@@ -1221,8 +1645,16 @@ class SurgeShortEngine:
 
 		self.console.print("\n" + "=" * 60)
 
-	def generate_report(self, output_dir: Optional[Path] = None) -> Path:
-		"""Generate detailed CSV report."""
+	def generate_report(self, output_dir: Optional[Path] = None, strategy_name: str = "surge_short") -> Path:
+		"""Generate detailed CSV report.
+		
+		Args:
+			output_dir: Output directory for the report
+			strategy_name: Name of the strategy for the report filename (default: "surge_short")
+			
+		Returns:
+			Path to the generated CSV file
+		"""
 		if output_dir is None:
 			output_dir = Path(__file__).resolve().parent.parent.parent / "reports"
 			output_dir.mkdir(parents=True, exist_ok=True)
@@ -1261,8 +1693,8 @@ class SurgeShortEngine:
 				pnl=t.pnl,
 				pnl_pct=float(t.pnl_pct) if t.pnl_pct else 0.0,
 				cumulative_balance=cumulative_balance,
-				strength_2h=t.coin_strength,
-				strength_12h=t.coin_strength,
+				strength_2h=getattr(t, 'strength_2h', t.coin_strength),
+				strength_12h=getattr(t, 'strength_12h', t.coin_strength),
 				tp_pct_used=t.tp_pct_used if hasattr(t, "tp_pct_used") else None,
 				hold_hours=t.hold_hours,
 			)
@@ -1303,4 +1735,143 @@ class SurgeShortEngine:
 		)
 
 		reporter = BacktestReporter(report_data)
-		return reporter.generate_full_report(output_dir)
+		return reporter.generate_full_report(output_dir, strategy_name)
+
+	# ------------------------------------------------------------------
+	# Signal Tracking & Logging
+	# ------------------------------------------------------------------
+
+	def _setup_logging(self, log_dir: str) -> None:
+		"""Set up file logging for backtest execution."""
+		import os
+		from datetime import datetime, timezone
+
+		os.makedirs(log_dir, exist_ok=True)
+		timestamp = datetime.now(timezone.utc).strftime('%Y%m%d_%H%M%S')
+		log_filename = f"hm1l_engine_{timestamp}.log"
+		self._log_file_path = os.path.join(log_dir, log_filename)
+		
+		# 🔧 CRITICAL FIX: Set root logger level to INFO
+		# Without this, INFO messages are filtered out before reaching handlers
+		root_logger = logging.getLogger()
+		root_logger.setLevel(logging.INFO)
+		
+		# Add file handler to root logger
+		file_handler = logging.FileHandler(self._log_file_path, encoding="utf-8")
+		file_handler.setLevel(logging.INFO)
+		file_handler.setFormatter(logging.Formatter("%(asctime)s - %(levelname)s - %(message)s"))
+		root_logger.addHandler(file_handler)
+	
+		logger.info(f"📝 Log file: {self._log_file_path}")
+	
+		# 🔧 Force flush to ensure log is written immediately
+		file_handler.flush()
+		
+		# 🔧 Test: Write another message to verify logging works
+		logger.info("✅ Logging system initialized successfully")
+		file_handler.flush()
+		
+		print(f"🔍 DEBUG: File handler added, handlers count: {len(root_logger.handlers)}")
+		print(f"🔍 DEBUG: Logger level: {root_logger.level}")
+		print(f"🔍 DEBUG: File handler level: {file_handler.level}")
+
+	def _record_signal(self, signal: ScannerSignal, confirmation_time: datetime) -> None:
+		"""Record a new signal when it's discovered."""
+		import uuid
+		
+		# 🆕 过滤逻辑: 与 hm1l.py 保持一致,确保每个交易对只有一个活跃信号/持仓
+		# 1. 检查是否已持仓
+		if signal.symbol in self._positions:
+			logger.debug(f"⏭️  跳过信号: {signal.symbol} 已持仓")
+			return
+		
+		# 2. 检查是否已有待处理的信号 (status='pending')
+		# 注意: 不检查所有历史记录,只检查待处理的信号
+		# 这样允许同一交易对在平仓后再次出现新信号
+		if any(rec.get("symbol") == signal.symbol and rec.get("status") == "pending" 
+		       for rec in self._signal_records):
+			logger.debug(f"⏭️  跳过信号: {signal.symbol} 已有待处理信号")
+			return
+
+		signal_id = str(uuid.uuid4())[:8]
+		earliest_entry_time = confirmation_time  # HM1L enters immediately after confirmation
+
+		self._signal_records.append({
+			"signal_id": signal_id,
+			"symbol": signal.symbol,
+			"signal_date": signal.signal_date.strftime("%Y-%m-%d %H:%M"),
+			"signal_time": signal.signal_date.strftime("%Y-%m-%d %H:00:00"),
+			"earliest_entry_time": earliest_entry_time.strftime("%Y-%m-%d %H:00:00"),
+			"signal_price": float(signal.price),
+			"buy_surge_ratio": float(signal.surge_ratio),
+			"target_drop_pct": 0.0,  # HM1L doesn't wait for price movement
+			"target_price": float(signal.price),
+			"status": "pending",
+			"entry_time": "",
+			"entry_price": "",
+			"note": "",
+		})
+
+	def _update_signal_record(self, symbol: str, signal_date: datetime, status: str, **kwargs) -> None:
+		"""Update signal record status and additional fields."""
+		signal_date_str = signal_date.strftime("%Y-%m-%d %H:%M")
+		
+		# Search from reversed to find the most recent instance
+		for rec in reversed(self._signal_records):
+			if rec['symbol'] == symbol and rec['signal_date'] == signal_date_str:
+				rec['status'] = status
+				for key, value in kwargs.items():
+					rec[key] = value
+				break
+
+	def generate_signal_report(self) -> Optional[str]:
+		"""Generate signal feedback CSV report.
+		
+		Returns:
+			Path to generated CSV file, or None if generation failed
+		"""
+		import os
+		import csv
+		from datetime import datetime, timezone
+
+		if not self._signal_records:
+			logger.info("No signals to report")
+			return None
+
+		# Mark remaining pending signals as unfilled
+		for rec in self._signal_records:
+			if rec.get("status") == "pending":
+				rec["status"] = "unfilled"
+				if not rec.get("note"):
+					rec["note"] = "回测区间内未触发目标价/未成交"
+
+		timestamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+		os.makedirs("reports", exist_ok=True)
+		csv_filename = f"reports/hm1l_signal_{timestamp}.csv"
+
+		try:
+			with open(csv_filename, "w", newline="", encoding="utf-8-sig") as csvfile:
+				fieldnames = [
+					"symbol",
+					"buy_surge_ratio",
+					"signal_time",
+					"signal_date",
+					"earliest_entry_time",
+					"signal_price",
+					"target_drop_pct",
+					"target_price",
+					"status",
+					"entry_time",
+					"entry_price",
+					"note",
+				]
+				writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+				writer.writeheader()
+				for rec in self._signal_records:
+					writer.writerow({k: rec.get(k, "") for k in fieldnames})
+
+			logger.info(f"📄 Signal report generated: {csv_filename}")
+			return csv_filename
+		except Exception as e:
+			logger.error(f"❌ Failed to generate signal report: {e}")
+			return None

@@ -6,7 +6,8 @@ from backend.strategies.rsi_strategy import RSIStrategy
 from backend.strategies.bollinger_strategy import BollingerBandsStrategy
 from backend.strategies.macd_strategy import MACDStrategy
 from backend.strategies.dual_ma_rsi import DualMARSIStrategy
-from backend.strategies.surge_short_v2 import SurgeShortV2Strategy
+from backend.strategies.signal_strategy import SignalStrategy, EngineContext
+from backend.strategies.hm1l_signal import HM1LSignalStrategy
 
 __all__ = [
     "BaseStrategy",
@@ -15,5 +16,7 @@ __all__ = [
     "BollingerBandsStrategy",
     "MACDStrategy",
     "DualMARSIStrategy",
-    "SurgeShortV2Strategy",
+    "SignalStrategy",
+    "EngineContext",
+    "HM1LSignalStrategy",
 ]

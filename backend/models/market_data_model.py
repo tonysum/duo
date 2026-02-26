@@ -11,7 +11,7 @@ from decimal import Decimal
 from enum import Enum
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 # =============================================================================
 # Enumerations
@@ -391,6 +391,14 @@ class FundingRateHistory(BinanceBaseModel):
     funding_rate: Decimal = Field(alias="fundingRate")
     funding_time: int = Field(alias="fundingTime")
     mark_price: Decimal | None = Field(default=None, alias="markPrice")
+
+    @field_validator("mark_price", mode="before")
+    @classmethod
+    def empty_str_to_none(cls, v: object) -> object:
+        """Binance returns empty string instead of null for historical records."""
+        if v == "" or v is None:
+            return None
+        return v
 
 
 class FundingRateInfo(BinanceBaseModel):

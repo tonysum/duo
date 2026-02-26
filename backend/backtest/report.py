@@ -137,11 +137,12 @@ class BacktestReporter:
             return f"{h}h {m}m {s:.0f}s"
         return f"{m}m {s:.0f}s"
     
-    def generate_csv(self, output_dir: Optional[Path] = None) -> Path:
+    def generate_csv(self, output_dir: Optional[Path] = None, strategy_name: str = "backtest") -> Path:
         """Generate detailed CSV report.
         
         Args:
             output_dir: Directory for output file. Defaults to PROJECT/reports/.
+            strategy_name: Name of the strategy for the report filename (default: "backtest").
             
         Returns:
             Path to generated CSV file.
@@ -152,7 +153,7 @@ class BacktestReporter:
         output_dir.mkdir(parents=True, exist_ok=True)
         
         timestamp = datetime.now(timezone.utc).strftime('%Y%m%d_%H%M%S')
-        filename = output_dir / f"backtest_report_{timestamp}.csv"
+        filename = output_dir / f"{strategy_name}_backtest_{timestamp}.csv"
         
         fieldnames = [
             '序号', '交易对', '卖量暴涨倍数', '当日买量倍数', '当日卖量倍数', 
@@ -339,15 +340,16 @@ class BacktestReporter:
         if len(self.data.trades) > limit:
             self.console.print(f"\n... 还有 {len(self.data.trades) - limit} 条交易记录, 详见CSV报告")
     
-    def generate_full_report(self, output_dir: Optional[Path] = None) -> Path:
+    def generate_full_report(self, output_dir: Optional[Path] = None, strategy_name: str = "backtest") -> Path:
         """Generate full report with console output and CSV.
         
         Args:
             output_dir: Directory for CSV file
+            strategy_name: Name of the strategy for the report filename
             
         Returns:
             Path to CSV file
         """
         self.print_summary()
         self.print_trades_table()
-        return self.generate_csv(output_dir)
+        return self.generate_csv(output_dir, strategy_name)
